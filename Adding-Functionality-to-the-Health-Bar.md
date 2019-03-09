@@ -5,5 +5,5 @@ A basic square sprite was created using Unity's built-in create sprite menu:
 
 ![Basic Square asset](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/MIlestone%202/SquareSprite.PNG)
 
-The sprite's anchor has been moved to the center left of the sprite (x position: 0, y position: 0.5). This forces the sprite to render entirely to the right of the origin point.
+The sprite's anchor has been moved to the center left of the sprite (x position: 0, y position: 0.5). This means the sprite will now render with that point as its origin point. If I increase the width of the sprite it will now only expand in the positive-x direction only.
 ![Anchored Sprite](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/MIlestone%202/LeftAnchoredSprite.PNG)
