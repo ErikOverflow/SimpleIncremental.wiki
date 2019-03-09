@@ -29,3 +29,27 @@ We can also access maxHealth from other scripts as a result of its public access
 [SerializeField]
 private int maxHealth = 10;
 ```
+### Setting your health
+At the start of the game, we set our character's health to its maxHealth and set it up as a method "RecalculateHealth" so that we can call it in Start, as well as externally when an enemy spawns.
+```
+public void ReCalculateHealth()
+    {
+        health = maxHealth;
+    }
+```
+### Handling the damage
+The methods for TakeDamage and Heal are pretty simple, but something important to note is that we are not actually initiating the damage internally. The damage comes from an attacker, so we leave the responsibility of calling the method to the attacker. We set the method as public so that it can be accessed externally.
+```
+    **public** void TakeDamage(int damage)
+    {
+        if(health > 0)
+        {
+            health -= damage;
+            if (health <= 0)
+            {
+                health = 0;
+            }
+        }
+    }
+```
+And that's it! You now have Monobehaviour that you can attach to any GameObject! If that game object is attacked, the attacker just has to call its target's TakeDamage method.
