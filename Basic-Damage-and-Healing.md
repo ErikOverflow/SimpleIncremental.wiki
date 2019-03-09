@@ -1,4 +1,4 @@
-### [Committed Code for this section](https://github.com/ErikOverflow/SimpleIncremental/blob/52a166ae2d9125d35ac7a5d7fee043321857d5bd/Simple%20Incremental/Assets/Scripts/CharacterHealth.cs)
+### [Committed Code for this milestone](https://github.com/ErikOverflow/SimpleIncremental/blob/52a166ae2d9125d35ac7a5d7fee043321857d5bd/Simple%20Incremental/Assets/Scripts/CharacterHealth.cs)
 
 For tracking basic damage and healing done to a character, we only need to keep track of 1 thing: health. You can take damage until your health reaches 0, and you can take healing until your health reaches its maximum.
 So we create a CharacterHealth script with a health and a maxHealth field!
@@ -52,4 +52,4 @@ I've also set up 2 simple sprites with a middle-left anchor for the Health bar. 
 
 We won't be able to see the heal affect or damage affect in the game yet, but we can set our inspector to debug mode and see even private variables changing:
 ![Debug mode option](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/Milestone%201/DebugMode.PNG)
-We will add health bar functionality in our next milestone: Adding Functionality to Health Bar
+We will add health bar functionality in our next milestone: [Adding Functionality to the Health Bar](https://github.com/ErikOverflow/SimpleIncremental/wiki/Adding-Functionality-to-the-Health-Bar)
