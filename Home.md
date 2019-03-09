@@ -5,7 +5,7 @@ Prior to diving in, consider checking out one of [Unity's tutorials](https://uni
 For each milestone or feature created, a commit will be created that encompasses the changes and labeled below. The commits and documentation will be in order, but if you are particularly interested in a feature, you can click on a link in the index below.
 
 # Index 
-[Commit 1 - Basic Damage and Healing functionality](https://github.com/ErikOverflow/SimpleIncremental/wiki/Basic-Damage-and-Healing)
+[Milestone 1 - Basic Damage and Healing functionality](https://github.com/ErikOverflow/SimpleIncremental/wiki/Basic-Damage-and-Healing)
 
 # Singular Responsibility!
 _Most beginners make the mistake of shoving too much functionality into an individual script. While you could technically get your game working with a few giant scripts, continuing to develop and extend that code requires an impressive mental fortitude and perseverance. **If your script handles 15 different things about a player, when you need to change 1 of them you have to worry about all of them!** This is where most beginners find themselves starting a new game development project every other day as they can't possibly keep up with the complexity._
