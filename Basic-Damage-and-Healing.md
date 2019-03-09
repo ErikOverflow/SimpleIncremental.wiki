@@ -52,4 +52,5 @@ I've also set up 2 simple sprites with a middle-left anchor for the Health bar. 
 
 We won't be able to see the heal affect or damage affect in the game yet, but we can set our inspector to debug mode and see even private variables changing:
 ![Debug mode option](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/Milestone%201/DebugMode.PNG)
-We will add health bar functionality in our next milestone: [Adding Functionality to the Health Bar](https://github.com/ErikOverflow/SimpleIncremental/wiki/Adding-Functionality-to-the-Health-Bar)
+We will add health bar functionality in our next milestone: 
+## [Adding Functionality to the Health Bar](https://github.com/ErikOverflow/SimpleIncremental/wiki/Adding-Functionality-to-the-Health-Bar)
