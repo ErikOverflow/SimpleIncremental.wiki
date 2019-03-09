@@ -23,6 +23,7 @@ public class CharacterHealth : MonoBehaviour
 }
 ```
 Since maxHealth is public, we can modify it directly from the inspector.![Inspector showing Max Health](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/InspectorMaxHealth.PNG)
+
 We can also access maxHealth from other scripts as a result of its public access modifier. We can set the value as private and still see it in the inspector by using the [SerializeField] attribute.
 ```
 [SerializeField]
