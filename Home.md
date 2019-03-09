@@ -22,4 +22,4 @@ public class CharacterHealth : MonoBehaviour
    public int maxHealth = 10;
 }
 ```
-Since maxHealth is public, we can modify it in the inspector.
+Since maxHealth is public, we can modify it in the inspector.![Inspector showing Max Health](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/InspectorMaxHealth.PNG)
