@@ -1,4 +1,5 @@
 # Basic Damage and Healing
+[Committed Code for this section](https://github.com/ErikOverflow/SimpleIncremental/blob/52a166ae2d9125d35ac7a5d7fee043321857d5bd/Simple%20Incremental/Assets/Scripts/CharacterHealth.cs)
 For tracking basic damage and healing done to a character, we only need to keep track of 1 thing: health. You can take damage until your health reaches 0, and you can take healing until your health reaches its maximum.
 So we create a CharacterHealth script with a health and a maxHealth field!
 ```
