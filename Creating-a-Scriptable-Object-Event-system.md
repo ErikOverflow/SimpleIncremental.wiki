@@ -2,7 +2,7 @@
 
 This milestone implements a system that Unity has already written about. Rather than re-explain the Scriptable Object component, please check out Unity's [Architect your code with Scriptable Objects](https://unity3d.com/how-to/architect-with-scriptable-objects) article. I'll be extending Unity's implementation in our next milestone for some more complex event use-cases.
 
-There are a few deviations in this project, such as enabling the GameEventListeners to listen to multiple different events. Here are the 2 scripts: [Game Event Listener Script](https://github.com/ErikOverflow/SimpleIncremental/blob/5e655ce091b7e5ca5bc8b19629a42eafc6f04097/Simple%20Incremental/Assets/Scripts/GameEventListener.cs), [Game Event Script](https://github.com/ErikOverflow/SimpleIncremental/blob/5e655ce091b7e5ca5bc8b19629a42eafc6f04097/Simple%20Incremental/Assets/Scripts/GameEvent.cs)
+There are a few modifications I have made to the scripts provided by Unity, such as enabling the GameEventListeners to listen to multiple different events. For direct reference here are the 2 customized GameEvent scripts: [Game Event Listener Script](https://github.com/ErikOverflow/SimpleIncremental/blob/5e655ce091b7e5ca5bc8b19629a42eafc6f04097/Simple%20Incremental/Assets/Scripts/GameEventListener.cs), [Game Event Script](https://github.com/ErikOverflow/SimpleIncremental/blob/5e655ce091b7e5ca5bc8b19629a42eafc6f04097/Simple%20Incremental/Assets/Scripts/GameEvent.cs)
 
 # Why use an event system?
 
