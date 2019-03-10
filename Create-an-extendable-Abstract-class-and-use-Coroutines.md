@@ -31,8 +31,6 @@ public class AttackStatBasic : AttackStat
 
 This is a very basic implementation. Since it implements AttackStat it will register as a class of that type when we call GetComponent<AttackStat>() from other scripts. 
 
-### Coroutine for Automatic attacking
-
 Let's create a little helper that automatically attacks for us. This is an incremental game after all!
 
 Our little helper is going to have an AttackStat that will determine how much damage he does. I want to make it possible to design multiple different types of little helpers, so I'm going to reference the abstract class AttackStat, rather than my more specific implementation. Someone else can now create and use their own implemention called "AttackStackAdvanced" that calculates the attack stat with more logic (possibly involving a level, random chance, or another new mechanic). This allows any developer to create and extend their own unique AttackStat logic that still being used in the same "HelperAttack".
@@ -89,7 +87,9 @@ I'll also add a listener to this EnemyManager component that is listening for en
 
 ![Enemy Death Listener in inspector](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/Milestone%205/EnemyManagerDeathListener.PNG)
 
-Now that I'm tracking targetable enemies through a singleton, I can access them from any other script in the game. Let's set up a Coroutine that attacks on a loop and waits for a cooldown between each attack. Let's also create a bool that we will use to prevent us from accidentally starting another Coroutine before the previous one finishes.
+### Coroutine for Automatic attacking
+
+Now that I'm tracking targetable enemies through a singleton, I can access them from any other script in the game. Let's set up a Coroutine that attacks on a loop and waits for a cooldown between each attack. Let's also create a bool that we will use to prevent us from accidentally starting another Coroutine before the previous one finishes. Let's also start the Coroutine from the Start() method to kick it off.
 
 ```
 public class HelperAttack : MonoBehaviour
@@ -101,6 +101,11 @@ public class HelperAttack : MonoBehaviour
     
     ...
     
+    private void Start()
+    {
+        StartCoroutine(StartAttackCycle());
+    }
+
     private IEnumerator StartAttackCycle()
     {
         while (!freeToAttack)
