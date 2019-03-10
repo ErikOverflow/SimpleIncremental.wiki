@@ -29,7 +29,9 @@ public class CharacterHealthUI : MonoBehaviour
 ```
 
 Note that here the **[SerializeField]** attribute is used to expose a non-public field to the unity inspector:
+
 ![Inspector configuration for healthBar transform](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/MIlestone%202/HealthBarInInspector.PNG)
 
-We will change the Red Healthbar transform's x-scale to the percentage of maxHealth. If the x-scale is 0.5, then the healthbar will take up half as much space, revealing the darker sprite beneath it.
+We will change the Red Healthbar transform's x-scale to the percentage of maxHealth. If the x-scale is 0.5, then the healthbar will take up half as much space, revealing the darker sprite beneath it:
+
 ![Half size health bar](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/MIlestone%202/HalfScaleXScale.PNG)
