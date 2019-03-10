@@ -44,3 +44,59 @@ Now we add a method that takes a single GameObject parameter to our GameEventLis
 Looking at the inspector, we can now see that there are 2 places to define listener responses. Any methods called in the first "Response()" field will be called with no parameters from the Event. Any methods called in the second field "Response with Object (GameObject)" will be called dynamically with the GameObject parameter passed from the event:
 
 ![Inspector with multiple response types](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/Milestone%204/ResponseWithObjectListener.PNG)
+
+We now have GameEvent and GameEventListener scripts that allow us to trigger events with a GameObject parameter and "forget about it".
+
+### Looting our enemies corpses for coins
+
+Now that we can pass GameObjects with our GameEvent objects, let's pass the gameObject to the Death Event in our CharacterHealth script:
+
+```
+            if (health <= 0)
+            {
+                deathEvent.Raise(gameObject);
+                health = 0;
+            }
+```
+
+Let's attach a new component to our enemy "Baddie" that contains the number of coins he holds:
+
+```
+public class CharacterLoot : MonoBehaviour
+{
+    public int coins = 10;
+}
+```
+
+![Baddie's inspector with money](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/Milestone%204/BaddieWithMoney.PNG)
+
+When our enemy dies, an event will be raised that contains the GameObject that died. Next, let's give our player "Bob" a way to keep track of coins, and a public method that can be used to give the player coins:
+
+```
+public class PlayerAwards : MonoBehaviour
+{
+    public int coins = 0;
+
+    public void GainCoins(int amount)
+    {
+        coins += amount;
+    }
+}
+```
+
+When we loot the corpse of the enemy, we will likely find some coins that the player will gain. Let's add a method that can loot the coins off of a GameObject:
+
+```
+    public void LootEnemy(GameObject go)
+    {
+        CharacterLoot cl = go.GetComponent<CharacterLoot>();
+        if(cl != null)
+            GainCoins(cl.coins);
+    }
+```
+
+Now we can add a GameEventListener to our player "Bob" that is listening to the Death Event, and pass the gameObject to the LootEnemy method:
+
+![Loot Enemy Listener](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/Milestone%204/LootCorpse.PNG)
+
+Any time a character dies, we will check to see if that enemy had a CharacterLoot component. If the character did, the player will take the coins.
