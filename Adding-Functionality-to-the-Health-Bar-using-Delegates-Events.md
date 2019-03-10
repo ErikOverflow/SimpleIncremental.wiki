@@ -91,3 +91,5 @@ We need to subscribe to the HealthChanged event on the CharacterHealth component
 _Note that we are using the Start method to subscribe to the event and point it at a method. We typically avoid subscribing to events in Awake() since we cannot be certain that other objects have already initialized their references to components or variables. In this case it shouldn't matter, but it is a good habit to keep in mind the order that monobehaviour methods will execute._
 
 Whenever the HealthChanged event is called in the CharacterHealth component, if there is a CharacterHealthUI component configured and subscribed to it, the HealthBar will now update!
+
+## We will add a scriptable Object Event system in our next milestone: [Creating a Scriptable Object Event system](https://github.com/ErikOverflow/SimpleIncremental/wiki/Creating-a-Scriptable-Object-Event-system)
