@@ -100,3 +100,5 @@ Now we can add a GameEventListener to our player "Bob" that is listening to the 
 ![Loot Enemy Listener](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/Milestone%204/LootCorpse.PNG)
 
 Any time a character dies, we will check to see if that enemy had a CharacterLoot component. If the character did, the player will take the coins.
+
+## Next milestone: [Creating an extendable Abstract class and using Coroutines](https://github.com/ErikOverflow/SimpleIncremental/wiki/Create-an-extendable-Abstract-class-and-use-Coroutines)
