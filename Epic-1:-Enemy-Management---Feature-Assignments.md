@@ -11,4 +11,4 @@ feature/dynamic-enemies - unassigned (Scriptable Objects in their original use c
 
 ---- feature/enemy-scaling - unassigned (depend on dynamic enemies)
 
-feature/loot - unassigned
+feature/loot - Tesseract
