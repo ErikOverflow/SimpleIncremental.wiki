@@ -29,7 +29,7 @@ public class AttackStatBasic : AttackStat
 }
 ```
 
-This is a very basic implementation. Since it implements AttackStat it will register as a class of that type when we call GetComponent<AttackStat>() from other scripts. 
+Since it implements AttackStat it will register as a class of that type when we call GetComponent<AttackStat>() from other scripts. 
 
 Let's create a little helper that automatically attacks for us. This is an incremental game after all!
 
