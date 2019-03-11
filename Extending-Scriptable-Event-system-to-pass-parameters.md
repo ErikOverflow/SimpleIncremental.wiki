@@ -95,7 +95,7 @@ When we loot the corpse of the enemy, we will likely find some coins that the pl
     }
 ```
 
-Now we can add a GameEventListener to our player "Bob" that is listening to the Death Event, and pass the gameObject to the LootEnemy method:
+Now we can add a GameEventListener to our player "Bob" that is listening to the Death Event, and pass the gameObject to the LootEnemy method (note that there are 2 types of "LootEnemy" methods to choose from in the dropdown. One static and the other Dynamic. You want to choose the **Dynamic method** so that it passes along the parameter):
 
 ![Loot Enemy Listener](https://raw.githubusercontent.com/ErikOverflow/WikiImages/master/Simple%20Incremental%20Images/Milestone%204/LootCorpse.PNG)
 
