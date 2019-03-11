@@ -14,7 +14,15 @@ Documentation MIA
 
 ### Enemy Movement
 
-Documentation MIA
+**Version 0.1**
+
+Movement.cs is a Monobehaviour with inspector configurable **target** and **terminationDistance**. Any GameObject with a Movement script attached can be triggered to start movement by calling movementComponent.StartMovement(). The enemy will continue to move until it reaches the terminationDistance from its target. It will then invoke the OnMovementFinished event.
+
+--Should not require ongoing updates as other code changes. This has no upward or sibling dependencies.
+--Possible optimizations: Move logic to a CoRoutine. This removes the Update method for each enemy which can have significant overhead, and will not consume any CPU cycles when not moving.
+--Possible future iterations: Use rigidbody2D and colliders with a velocity to automatically stop movement upon collision with player.
+
+Author: Voley
 
 ### Dynamic Enemies
 
@@ -25,6 +33,8 @@ Dynamically assigns enemy stats based on a Scriptable Object asset "Enemy Templa
 To dynamically create an enemy, create a gameObject and attach the "EnemyHook" component. You can then attach EnemyHealth, EnemyLoot, and a SpriteRenderer to the object. You can optionally add EnemyHealthUI to the enemy. Create a new "Enemy Template" asset and set it up with the respective stats and fields you want. Drag and drop the new template onto your EnemyHook component and it should automatically populate the other components of the object.
 
 --Note, this will need ongoing updates as enemy complexity increases. Introduction of any other enemy features may require a refactoring or revisiting of this code.
+
+Author: ErikOverflow
 
 ### Loot Drop
 
