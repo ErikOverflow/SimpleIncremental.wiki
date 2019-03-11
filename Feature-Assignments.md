@@ -7,7 +7,7 @@ feature/Spawning-enemies - Raganvald
 
 feature/enemy-attacks - MadMattx
 
-feature/enemy-movement - unassigned
+(Complete) feature/enemy-movement - Voley
 
 feature/dynamic-enemies - ErikOverflow(Scriptable Objects in their original use case)
 
