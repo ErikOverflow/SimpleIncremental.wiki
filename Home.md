@@ -4,7 +4,7 @@ Prior to diving in, consider checking out one of [Unity's tutorials](https://uni
 ## How do I read this documentation?
 For each milestone or feature created, a commit will be created that encompasses the changes and labeled below. The commits and documentation will be in order, but if you are particularly interested in a feature, you can click on a link in the index below.
 
-# Index 
+# Milestone guide
 
 [Milestone 1 - Basic Damage and Healing functionality](https://github.com/ErikOverflow/SimpleIncremental/wiki/Basic-Damage-and-Healing)
 
