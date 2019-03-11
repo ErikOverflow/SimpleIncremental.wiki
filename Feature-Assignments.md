@@ -9,7 +9,7 @@ feature/enemy-attacks - MadMattx
 
 feature/enemy-movement - unassigned
 
-feature/dynamic-enemies - unassigned (Scriptable Objects in their original use case)
+feature/dynamic-enemies - ErikOverflow(Scriptable Objects in their original use case)
 
 ---- feature/enemy-scaling - unassigned (depend on dynamic enemies)
 
