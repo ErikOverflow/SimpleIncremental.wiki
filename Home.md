@@ -21,4 +21,14 @@ _Most beginners make the mistake of shoving too much functionality into an indiv
 
 You can avoid code monoliths by coding with [SOLID design principles](https://stackify.com/solid-design-principles/) in  mind. Specifically in this case, the single responsibility principle. Every script should only be responsible for one functionality. It is at your discretion as to what degree "singular responsibility" means since technically you could have a script "responsible for the player" that does 100 different things. However, you could also technically break a script down into parts that are too small to reasonably manage as well. This is something that is learned over time, so don't sweat it. Try your best and learn from past frustrations and others.
 
-# Features (Currently on Epic 1)
+# Epics
+
+### Enemy Management (curently focusing only on this epic)
+
+### Player Progression
+
+### Saving and level design
+
+### Player Interaction
+
+### Player Automation
