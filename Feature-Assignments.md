@@ -1,7 +1,7 @@
-##KEY THINGS TO NOTE
+## KEY THINGS TO NOTE
 ### Make any development and configuration changes in a new scene, do not affect the main scene.
 
-##Epic 1
+## Enemy Management
 
 feature/Spawning-enemies - Raganvald
 
