@@ -20,7 +20,7 @@ Movement.cs is a Monobehaviour with inspector configurable **target** and **term
 
 --Should not require ongoing updates as other code changes. This has no upward or sibling dependencies.
 
---Possible optimizations: Move logic to a CoRoutine. This removes the Update method for each enemy which can have significant overhead, and will not consume any CPU cycles when not moving.
+--Possible optimizations: Move logic to a Coroutine. This removes the Update method for each enemy which can have significant overhead, and will not consume any CPU cycles when not moving.
 
 --Possible future iterations: Use rigidbody2D and colliders with a velocity to automatically stop movement upon collision with player.
 
