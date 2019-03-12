@@ -27,6 +27,6 @@ You can avoid code monoliths by coding with [SOLID design principles](https://st
 
 ### [Player Progression](https://github.com/ErikOverflow/SimpleIncremental/wiki/EPIC:-Player-Progression)
 
-### Saving and level design
+### [Saving and level design](https://github.com/ErikOverflow/SimpleIncremental/wiki/EPIC:-Saving-and-Level-Design)
 
-### Player Interaction
+### [Player Interaction](https://github.com/ErikOverflow/SimpleIncremental/wiki/EPIC:-Player-Interaction)
