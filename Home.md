@@ -30,5 +30,3 @@ You can avoid code monoliths by coding with [SOLID design principles](https://st
 ### Saving and level design
 
 ### Player Interaction
-
-### Player Automation
