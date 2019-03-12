@@ -6,7 +6,7 @@ Documentation MIA
 
 ### Enemy Attacks (In progress by MadMattx)
 
-Documentation MIA
+--Upon first implementation, Dynamic enemies will need to be revisited to add Attack Stats/
 
 ### Enemy Scaling
 
