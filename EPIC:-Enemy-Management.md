@@ -28,7 +28,7 @@ Author: Voley
 
 ### Dynamic Enemies
 
-**Version 0.1**
+<details><summary>**Version 0.1**</summary>
 
 Dynamically assigns enemy stats based on a Scriptable Object asset "Enemy Template".
 
@@ -36,7 +36,7 @@ To dynamically create an enemy, create a gameObject and attach the "EnemyHook" c
 
 --Note, this will need ongoing updates as enemy complexity increases. Introduction of any other enemy features may require a refactoring or revisiting of this code.
 
-Author: ErikOverflow
+Author: ErikOverflow</details>
 
 ### Loot Drop (Assigned to Teseract)
 
