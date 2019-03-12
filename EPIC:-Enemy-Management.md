@@ -38,6 +38,12 @@ To dynamically create an enemy, create a gameObject and attach the "EnemyHook" c
 
 Author: ErikOverflow</details>
 
+<details><summary>Version 0.2</summary>
+
+Added movementSpeed to enemy template and EnemyHook.
+
+Author: ErikOverflow</details>
+
 ### Loot Drop (Assigned to Teseract)
 
 Documentation MIA
