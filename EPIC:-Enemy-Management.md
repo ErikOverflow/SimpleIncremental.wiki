@@ -1,10 +1,10 @@
 # Features
 
-### Spawning enemies
+### Spawning enemies (In progress by Raganvald)
 
 Documentation MIA
 
-### Enemy Attacks
+### Enemy Attacks (In progress by MadMattx)
 
 Documentation MIA
 
@@ -38,6 +38,6 @@ To dynamically create an enemy, create a gameObject and attach the "EnemyHook" c
 
 Author: ErikOverflow
 
-### Loot Drop
+### Loot Drop (Assigned to Teseract)
 
 Documentation MIA
