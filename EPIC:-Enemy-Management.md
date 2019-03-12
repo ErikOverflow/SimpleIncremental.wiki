@@ -28,7 +28,7 @@ Author: Voley
 
 ### Dynamic Enemies
 
-<details><summary>**Version 0.1**</summary>
+<details><summary>Version 0.1</summary>
 
 Dynamically assigns enemy stats based on a Scriptable Object asset "Enemy Template".
 
