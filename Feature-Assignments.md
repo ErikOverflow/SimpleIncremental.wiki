@@ -9,7 +9,7 @@ feature/enemy-attacks - MadMattx
 
 (Complete) feature/enemy-movement - Voley
 
-feature/dynamic-enemies - ErikOverflow(Scriptable Objects in their original use case)
+(Complete) feature/dynamic-enemies - ErikOverflow(Scriptable Objects in their original use case)
 
 ---- feature/enemy-scaling - unassigned (depend on dynamic enemies)
 
