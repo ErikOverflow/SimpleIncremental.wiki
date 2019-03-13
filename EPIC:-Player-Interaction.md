@@ -6,7 +6,7 @@
 
 **Requirements:**
 
-1. Configurable projectiles (Should be scriptableObjects). Configurable attributes:
+1. Configurable projectiles (Should be Scriptable Objects). Configurable attributes:
     1. Sprite
     2. Damage
     3. Speed
