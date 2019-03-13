@@ -38,13 +38,11 @@ _Note_: Do not begin this feature until a primitive item system is created.
 
 ***
 
-### Upgrade Menu (Dependency on Updates)
+### Upgrade Menu (Dependency on Upgrades)
 
 **Requirements:**
 
-1. Ability to upgrade player's stats further for in-game currency. Stats to upgrade:
-    1. Attack damage (Additive)
-    2. Attack damage (Multiplicative)
-    3. Health (Additive)
-    4. Health (Multiplicative)
+1. Ability to upgrade player's stats further for in-game currency.
 2. Serialize upgrade stats to a file on change.
+
+_Note_: Do not beging this feature until primitive upgrade logic is created.
