@@ -1,8 +1,8 @@
 # Features
 
-### Shooting Projectiles (Attacking)
-
 ***
+
+### Shooting Projectiles (Attacking)
 
 **Requirements:**
 
@@ -23,9 +23,9 @@
 
 1. Ability to stop game time through event trigger. (Hint: into the timescale variable in Unity)
 
-### Inventory Menu (Dependency on Item system)
-
 ***
+
+### Inventory Menu (Dependency on Item system)
 
 **Requirements:**
 
