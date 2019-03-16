@@ -12,6 +12,8 @@ Documentation MIA
 
 Documentation MIA
 
+***
+
 ### Enemy Movement
 
 **Version 0.1**
@@ -26,8 +28,30 @@ Movement.cs is a Monobehaviour with inspector configurable **target** and **term
 
 Author: Voley
 
+***
+
 ### Dynamic Enemies
 
+**Version 1.0**
+
+All enemy logic is now controlled by an EnemyStatsSystem, an EnemyHook, and a series of StatAugments. The EnemyStatsSystem contains a reference to the EnemyHook all StatAugment components (ordered by priority) attached to the enemy. 
+
+Enemy Templates contain a Sprite, Name, and any "base data" for the Enemy's stats.
+
+When "ApplyAugments" is invoked from the StatsSystem, the EnemyHook will use the template populate all of the base stats for that enemy. Then augments are run in order of priority on the stats to "augment" them to their final state. Augments can also be applied outside of runtime by clicking the "ReCalculate Stats" button on the EnemyStatsSystem script.
+
+Enemy Stats Include:
+
+* Level
+* CharacterHealth (Health and MaxHealth)
+* CharacterLoot (Coins)
+* Movement (Move Speed)
+
+Current Augments Include:
+
+* Scale Enemy By Level
+
+_Past Version: _
 <details><summary>Version 0.1</summary>
 
 Dynamically assigns enemy stats based on a Scriptable Object asset "Enemy Template".
