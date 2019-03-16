@@ -51,7 +51,8 @@ Current Augments Include:
 
 * Scale Enemy By Level
 
-_Past Version: _
+_Past Versions:_
+
 <details><summary>Version 0.1</summary>
 
 Dynamically assigns enemy stats based on a Scriptable Object asset "Enemy Template".
