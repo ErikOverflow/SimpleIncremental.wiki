@@ -1,5 +1,7 @@
 ### [Committed code for this milestone](https://github.com/ErikOverflow/SimpleIncremental/tree/milestone/Abstract-Class-and-Coroutines)
 
+# **NOTE: HelperAttack has been removed from the current master**
+
 Abstract classes are a useful tool in C# that enforces some rigidity to development. An abstract class can be considered a pre-built template that allows others to overwrite or extend that class with ease. In Unity, interfaces are often replaced by abstracts because abstracts can implement Monobehaviour (and attached to GameObjects).
 
 ### Abstract AttackStat
