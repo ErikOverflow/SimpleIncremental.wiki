@@ -51,7 +51,7 @@ Current Augments Include:
 
 * Scale Enemy By Level
 
-_Past Versions:_
+**_Past Versions:_**
 
 <details><summary>Version 0.1</summary>
 
