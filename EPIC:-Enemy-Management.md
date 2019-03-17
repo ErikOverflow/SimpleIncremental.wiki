@@ -18,7 +18,7 @@ Depends directly on CharacterHealth and a ParticleSystem being attached and conf
 
 Author: Raganvald
 
-### Enemy Scaling
+### Enemy Scaling by Level
 
 **Version 1.0**
 
