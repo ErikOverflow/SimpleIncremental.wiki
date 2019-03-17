@@ -4,9 +4,9 @@
 
 Documentation MIA
 
-### Enemy Attacks (In progress by MadMattx)
+### Enemy Attacks (Open)
 
---Upon first implementation, feature/Dynamic-Enemies will need to be revisited to add Attack Stats to the hook
+Documenation MIA
 
 ### Enemy Scaling
 
