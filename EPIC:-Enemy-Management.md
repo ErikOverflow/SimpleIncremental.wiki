@@ -10,6 +10,8 @@ Documentation MIA
 
 ### Enemy On-Hit effects
 
+**Version 1.0**
+
 A script CharacterHealthEffect subscribes to the CharacterHealth.HealthChanged event and plays a particle system when health changes.
 
 Depends directly on CharacterHealth and a ParticleSystem being attached and configured to the GameObject.
