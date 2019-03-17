@@ -6,7 +6,15 @@ Documentation MIA
 
 ### Enemy Attacks (Open)
 
-Documenation MIA
+Documentation MIA
+
+### Enemy On-Hit effects
+
+A script CharacterHealthEffect subscribes to the CharacterHealth.HealthChanged event and plays a particle system when health changes.
+
+Depends directly on CharacterHealth and a ParticleSystem being attached and configured to the GameObject.
+
+Author: Raganvald
 
 ### Enemy Scaling
 
@@ -32,6 +40,8 @@ Multiplier for the first 10 levels assuming Gate = 5, Ramp = 0.1, and Gate Jump 
 | 8     	| 2.3        	|
 | 9     	| 2.4        	|
 | 10    	| 4          	|
+
+Author: ErikOverflow
 
 ***
 
