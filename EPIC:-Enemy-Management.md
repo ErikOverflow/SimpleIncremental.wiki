@@ -10,7 +10,28 @@ Documenation MIA
 
 ### Enemy Scaling
 
-Documentation MIA
+**Version 1.0**
+
+A Scale By Enemy Level script was created and added as a StatAugment to be picked up by the EnemyStatsSystem described in the Dynamic Enemies section below.
+
+Scaling follows a linear difficulty increase for each level (Ramp). After a specified number of levels (Gate) the linear component resets back to 0 and instead the difficulty difficulty jumps by a larger number (Gate Jump). A multiplier is created from this method and multiplied by the stats specified in Scale By Enemy Level (Gold Drop and Character Health).
+
+Difficulty multiplier equation: multiplier = (_level_ % **gate**) * **Ramp** + (**GateJump** ^ Floor(_level_ / **gate**))
+
+Multiplier for the first 10 levels assuming Gate = 5, Ramp = 0.1, and Gate Jump = 2:
+
+| Level 	| Multiplier 	|
+|-------	|------------	|
+| 1     	| 1.1        	|
+| 2     	| 1.2        	|
+| 3     	| 1.3        	|
+| 4     	| 1.4        	|
+| 5     	| 2.0        	|
+| 6     	| 2.1        	|
+| 7     	| 2.2        	|
+| 8     	| 2.3        	|
+| 9     	| 2.4        	|
+| 10    	| 4          	|
 
 ***
 
@@ -34,7 +55,7 @@ Author: Voley
 
 **Version 1.0**
 
-All enemy logic is now controlled by an EnemyStatsSystem, an EnemyHook, and a series of StatAugments. The EnemyStatsSystem contains a reference to the EnemyHook all StatAugment components (ordered by priority) attached to the enemy. 
+All enemy initialization logic is now controlled by an EnemyStatsSystem, an EnemyHook, and a series of StatAugments. The EnemyStatsSystem contains a reference to the EnemyHook all StatAugment components (ordered by priority) attached to the enemy. 
 
 Enemy Templates contain a Sprite, Name, and any "base data" for the Enemy's stats.
 
