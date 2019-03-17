@@ -102,6 +102,6 @@ Added movementSpeed to enemy template and EnemyHook.
 
 Author: ErikOverflow</details>
 
-### Loot Drop (Assigned to Teseract)
+### Loot Drop (Assigned to Tesseract)
 
 Documentation MIA
