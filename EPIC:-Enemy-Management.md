@@ -20,7 +20,7 @@ Documentation MIA
 
 Movement.cs is a Monobehaviour with inspector configurable **target** and **terminationDistance**. Any GameObject with a Movement script attached can be triggered to start movement by calling movementComponent.StartMovement(). The enemy will continue to move until it reaches the terminationDistance from its target. It will then invoke the OnMovementFinished event.
 
-**--Outstanding Bug: Prefabs cannot target a transform unless they are placed in a scene. Cannot spawn enemies with a target. I (Erik) was wrong on making this configurable. Will need to find and set target to chase during runtime (during Awake or OnEnable).**
+**--Outstanding Bug: Prefabs cannot target a transform unless they are placed in a scene. Cannot spawn enemies with a target. I (Erik) was wrong on making this configurable. Will need to find and set target to chase during runtime (during Awake, Start, or OnEnable).**
 
 --Should not require ongoing updates as other code changes. This has no upward or sibling dependencies.
 
