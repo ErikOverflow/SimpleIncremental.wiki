@@ -6,7 +6,17 @@ Documentation MIA
 
 ### Enemy Attacks (In progress by ErikOverflow)
 
-Documentation MIA
+**Requirements**
+
+Enemies can attack 2 ways: Melee and Ranged.
+
+1. Ranged - damage is dictated by 2 things:
+    1. Ranged Attack damage.
+    2. Attack frequency.
+
+2. Melee - damage is dictated by:
+    1. Melee Attack damage
+    2. Additionally, melee attacks give knockback.
 
 ### Enemy On-Hit effects
 
