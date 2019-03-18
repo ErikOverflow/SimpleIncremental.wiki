@@ -8,6 +8,8 @@ Documentation MIA
 
 **Requirements**
 
+**Version 1.0**
+
 Enemies can attack 2 ways: Melee and Ranged.
 
 1. Ranged - damage is dictated by 2 things:
