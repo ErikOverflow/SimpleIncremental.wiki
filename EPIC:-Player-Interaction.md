@@ -4,6 +4,8 @@
 
 ### Shooting Projectiles (Attacking)
 
+<details><summary>Requirements</summary>
+
 **Requirements:**
 
 1. Configurable projectiles (Should be Scriptable Objects). Configurable attributes:
@@ -14,6 +16,11 @@
 
 2. Projectiles are launched on click in the direction of the click.
 3. Damage is applied to enemy targets upon collision.
+</details>
+
+**Version 1.0**
+
+TODO: Explanation of script dependencies and the general player attack
 
 ***
 
