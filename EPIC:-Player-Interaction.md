@@ -20,7 +20,27 @@
 
 **Version 1.0**
 
-TODO: Explanation of script dependencies and the general player attack
+This uses dynamic object pooling for projectiles.
+
+Weapons in general:
+
+* All weapons implement the [Weapon Abstract Class](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Abstracts/Weapon.cs).
+* An example implementation of the Weapon class is the [Projectile Weapon](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/ProjectileWeapon.cs)
+* All weapons have an Attack method with a directional vector. For projectile weapons, the directional vector is the direction that the projectile will be launched.
+
+Calculating Weapon stats:
+
+**The [WeaponStatsSystem](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/WeaponStatsSystem.cs) handles initializing and modifying the weapon stats based on scripts attached and templates assigned in the hook.**
+
+1. ApplyAugments() is called externally via a GameEventListener and an event (for equipment changed, etc.)
+2. The [WeaponHook](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/WeaponHook.cs) initializes the weapon components based on the template assigned.
+3. All StatAugment scripts attached to the GameObject are iterated in order of priority and applied.
+
+Dependencies:
+* WeaponHook depends on the available Weapon implementations (Like WeaponProjectile and WeaponMelee).
+* WeaponHook hooks the template into its required components, so any components required by any weapon templates should be attached to the WeaponHook. Null checks are using in place of RequireComponent so that it is possible to remove these components.
+* WeaponStatsSystem depends on WeaponHook. The stats system requires _base stats_ to augment, which come from the hook.
+* StatAugment implementations depend on a StatsSystem to be applied
 
 ***
 
