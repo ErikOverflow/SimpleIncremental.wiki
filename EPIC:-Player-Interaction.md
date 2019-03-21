@@ -4,6 +4,8 @@
 
 ### Shooting Projectiles (Attacking)
 
+**TODO:** Modify hook to take in WeaponInstance. Remove Weapon controller and make each weapon self-responsible.
+
 <details><summary>Requirements</summary>
 
 **Requirements:**
