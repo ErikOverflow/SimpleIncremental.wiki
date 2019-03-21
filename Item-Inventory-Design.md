@@ -2,7 +2,6 @@ Scriptable Objects:
 
 1. Abstract Item : ScriptableObject
     * _abstract void Use()_
-    * _abstract void CreateInstance()_
     1. Equipment: Item
         1. Weapon : Equipment
             1. WeaponRanged : Weapon
