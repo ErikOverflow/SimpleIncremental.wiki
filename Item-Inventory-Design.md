@@ -1,7 +1,8 @@
 Scriptable Objects:
 
-1. Abstract Item : ScriptableObject
-    * _abstract void Use()_
+1. Item : ScriptableObject
+    * _public virtual void Use()_
+    * _Sprite sprite_
     1. Equipment: Item
         1. Weapon : Equipment
             1. WeaponRanged : Weapon
@@ -14,7 +15,7 @@ Scriptable Objects:
         2. Buff : Consumable
 
 (Serializable)
-1. Abstract ItemInstance
+1. ItemInstance
     * Item item
     1. EquipmentInstance
         * Level
