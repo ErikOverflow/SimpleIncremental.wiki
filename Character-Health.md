@@ -1,4 +1,4 @@
-[Character Health](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterHealth.cs) has 3 methods:
+[Character Health](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterHealth.cs) has 3 custom methods:
 
 * .ResetHealth()
 * .TakeDamage()
