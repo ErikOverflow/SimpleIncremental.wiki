@@ -9,9 +9,10 @@ Each feature or component of this code will be documented with dependencies, dep
 ### Enemy Dependency Hierarchy
 
 * Enemy Template
-    * EnemyHook
+    * Enemy Hook
+        * Sprite Renderer
         * Enemy Stats System
-            * Sprite Renderer
+            * Enemy Hook
             * Character Health
                 * Character Health UI
                 * CharacterHealthEffect
@@ -20,6 +21,9 @@ Each feature or component of this code will be documented with dependencies, dep
             * Enemy Attack Ranged
             * Enemy Attack Melee
             * Scale Enemy By Level
+* Character Health
+    * Character Health UI
+    * CharacterHealthEffect
 * Enemy Targeting
     * Enemy Movement
     * Enemy Attack Ranged
