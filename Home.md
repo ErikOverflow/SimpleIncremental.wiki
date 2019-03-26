@@ -2,7 +2,15 @@
 Prior to diving in, consider checking out one of [Unity's tutorials](https://unity3d.com/learn/tutorials).
 
 ## How do I read this documentation?
-For each milestone or feature created, a commit will be created that encompasses the changes and labeled below. The commits and documentation will be in order, but if you are particularly interested in a feature, you can click on a link in the index below.
+Each feature or component of this code will be documented with dependencies, dependents, and a brief overview of how to implement, customize, or extend them. I personally find line by line code breakdowns to be too, but I'll try to call out important Unity or C# concepts that are used so that you can learn from them. Below is a Code Hierarchy that highlights the overall **code dependencies**. **Note:** _this is not the same as a GameObject hierarchy. This details connections between scripts only._
+
+# Code Hierarchy
+
+* Character Health
+    * Character Health UI
+    * CharacterHealthEffect
+* Character Damage
+
 
 # Singular Responsibility!
 _Most beginners make the mistake of shoving too much functionality into an individual script. While you could technically get your game working with a few giant scripts, continuing to develop and extend that code requires an impressive mental fortitude and perseverance. **If your script handles 15 different things about a player, when you need to change 1 of them you have to worry about all of them!** This is where most beginners find themselves starting a new game development project every other day as they can't possibly keep up with the complexity._
