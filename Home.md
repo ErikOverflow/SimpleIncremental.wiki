@@ -9,7 +9,7 @@ Each feature or component of this code will be documented with dependencies, dep
 ### Enemy Dependency Hierarchy
 
 * Enemy Template
-    * Enemy Hook & Enemy Stats System
+    * [Enemy Hook & Enemy Stats System](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Hook-and-Enemy-Stats-System)
         * Sprite Renderer
         * Character Health
         * Character Loot
