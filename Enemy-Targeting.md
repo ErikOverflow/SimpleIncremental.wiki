@@ -1,4 +1,4 @@
-[Enemy Targeting](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyTargeting.cs) requires a **Collider2D **set as a trigger.
+[Enemy Targeting](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyTargeting.cs) requires a **Collider2D ** set as a trigger.
 
 This script keeps track of the current enemy's primary target. This target is a public variable that can be read by dependent scripts like Enemy Movement and Enemy Attack Ranged.
 
