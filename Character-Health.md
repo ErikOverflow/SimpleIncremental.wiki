@@ -4,8 +4,6 @@
 * .TakeDamage()
 * .Heal()
 
-The entire script is pretty small, so I won't be explaining the mathematics or logic for these methods here.
-
 The script also has 2 events that are invoked whenever the logical conditions are met:
 * HealthChanged (invoked at the end of all 3 methods)
 * OnDeath (invoked from TakeDamage when health goes below 0)
