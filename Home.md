@@ -11,14 +11,14 @@ Each feature or component of this code will be documented with dependencies, dep
 * [Enemy Template](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Template)
     * [Enemy Hook & Enemy Stats System](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Hook-and-Enemy-Stats-System)
         * Sprite Renderer
-        * Character Health
+        * [Character Health](https://github.com/ErikOverflow/SimpleIncremental/wiki/Character-Health)
         * Character Loot
         * Enemy Movement
         * Enemy Attack Ranged
         * Enemy Attack Melee
         * Scale Enemy By Level
 
-* Character Health
+* [Character Health](https://github.com/ErikOverflow/SimpleIncremental/wiki/Character-Health)
     * Character Health UI
     * CharacterHealthEffect
 * Enemy Targeting
