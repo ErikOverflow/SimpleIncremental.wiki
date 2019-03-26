@@ -4,7 +4,7 @@ This script keeps track of the current enemy's primary target. This target is a 
 
 There is one custom method for this script:
 * .PlayerDied() _(removes the target and alerts listeners that the target has been lost)_
-    * Note: This method is triggered externally. In this current use case, it is trigger by a Game Event Listener subscribed to the Player Died event.
+    * Note: This method triggered by a Game Event Listener subscribed to the Player Died event. This avoids coupling to the player's CharacterHealth script.
 
 This script has 2 subscribable events:
 * OnNewTargetAcquired _(invoked when a target enters the Collider2D trigger attached to the Game Object)_
