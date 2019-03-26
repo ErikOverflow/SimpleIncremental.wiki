@@ -1,4 +1,4 @@
-Enemy Template is a ScriptableObject that allows designers and non-coders to customize unique enemies. Templates act as a baseplate for enemy values. The values here are not necessarily going to be the same values you see in game after other scripts have modified them further.
+[Enemy Template](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/ScriptableObjects/EnemyTemplate.cs) is a ScriptableObject that allows designers and non-coders to customize unique enemies. Templates act as a baseplate for enemy values. The values here are not necessarily going to be the same values you see in game after other scripts have modified them further.
 
 To create a custom enemy, you can right-click anywhere in the project and select Create > Enemy Template. You can customize the following attributes:
 * Name
