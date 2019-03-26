@@ -2,7 +2,7 @@
 Prior to diving in, consider checking out one of [Unity's tutorials](https://unity3d.com/learn/tutorials).
 
 ## How do I read this documentation?
-Each feature or component of this code will be documented with dependencies, dependents, and a brief overview of how to implement, customize, or extend them. I personally find line by line code breakdowns to be too, but I'll try to call out important Unity or C# concepts that are used so that you can learn from them. Below is a Code Dependency Hierarchy that highlights the overall **code dependencies**. **Note:** _this is not the same as a GameObject hierarchy. This details connections between scripts only._
+Each feature or component of this code will be documented with dependencies, dependents, and a brief overview of how to implement, customize, or extend them. I personally find line by line code breakdowns to be too, but I'll try to call out important Unity or C# concepts that are used so that you can learn from them. Below is a Code Dependency Hierarchy that highlights the overall **code dependencies**. **Note:** _this is not the same as a GameObject hierarchy. This details dependencies between scripts only._
 
 # Code Dependency Hierarchy
 
