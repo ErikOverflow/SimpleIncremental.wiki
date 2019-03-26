@@ -21,7 +21,7 @@ Each feature or component of this code will be documented with dependencies, dep
 * [Character Health](https://github.com/ErikOverflow/SimpleIncremental/wiki/Character-Health)
     * Character Health UI
     * CharacterHealthEffect
-* Enemy Targeting
+* [Enemy Targeting](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Targeting)
     * Enemy Movement
     * Enemy Attack Ranged
 * Character Level
