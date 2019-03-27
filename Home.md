@@ -26,7 +26,7 @@ Each feature or component of this code will be documented with dependencies, dep
 * [Enemy Targeting](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Targeting)
     * Enemy Movement
     * Enemy Attack Ranged
-* (Stat Augment) [Scale Enemy By Level](https://github.com/ErikOverflow/SimpleIncremental/wiki/Scale-By-Enemy-Level)
+* [Scale Enemy By Level](https://github.com/ErikOverflow/SimpleIncremental/wiki/Scale-By-Enemy-Level)(Stat Augment) 
     * Character Health
     * Character Loot
     * Enemy Attack Ranged
