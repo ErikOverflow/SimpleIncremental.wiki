@@ -1,6 +1,6 @@
 The [Enemy Hook](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyHook.cs) acts as a constructor for the components attached to the enemy. The Enemy Hook translates and hooks the Enemy Template values into their corresponding constructors. _The Enemy Hook is only used to define the base stats for the enemy. It does not do complex calculations like scaling or augmentations._
 
-The [Enemy Stats System](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyStatsSystem.cs) is used to organize Stat Augments in a configurable and predictable manner. The Enemy Stats System first triggers the Enemy Hook's Hook() method to initialize all of the GameObject's components. Then the Enemy Stats System iterates through all Stat Augments (in order of priority) attached to the Enemy and its children and triggers the Augment() method for each.
+The [Enemy Stats System](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyStatsSystem.cs) is used to invoke Stat Augments in a configurable and predictable manner. The Enemy Stats System first triggers the Enemy Hook's Hook() method to initialize all of the GameObject's components. Then the Enemy Stats System iterates through all Stat Augments (in order of priority) attached to the Enemy and its children and triggers the Augment() method for each.
 
 ***
 
