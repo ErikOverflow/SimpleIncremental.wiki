@@ -16,7 +16,7 @@ Each feature or component of this code will be documented with dependencies, dep
         * Enemy Movement
         * Enemy Attack Ranged
         * Enemy Attack Melee
-        * Scale Enemy By Level
+        * All Stat Augments on the GameObject or its children
 
 * [Character Health](https://github.com/ErikOverflow/SimpleIncremental/wiki/Character-Health)
     * Character Health UI
@@ -24,7 +24,7 @@ Each feature or component of this code will be documented with dependencies, dep
 * [Enemy Targeting](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Targeting)
     * Enemy Movement
     * Enemy Attack Ranged
-* Scale Enemy By Level
+* (Stat Augment) Scale Enemy By Level
     * Character Health
     * Character Loot
     * Enemy Attack Ranged
