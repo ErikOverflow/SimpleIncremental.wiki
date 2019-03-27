@@ -24,12 +24,11 @@ Each feature or component of this code will be documented with dependencies, dep
 * [Enemy Targeting](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Targeting)
     * Enemy Movement
     * Enemy Attack Ranged
-* Character Level
-    * Scale Enemy By Level
-        * Character Health
-        * Character Loot
-        * Enemy Attack Ranged
-        * Enemy Attack Melee
+* Scale Enemy By Level
+    * Character Health
+    * Character Loot
+    * Enemy Attack Ranged
+    * Enemy Attack Melee
 
 
 # Singular Responsibility!
