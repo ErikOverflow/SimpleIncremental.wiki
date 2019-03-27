@@ -2,11 +2,11 @@
 Prior to diving in, consider checking out one of [Unity's tutorials](https://unity3d.com/learn/tutorials).
 
 ## How do I read this documentation?
-Each feature or component of this code will be documented with dependencies, dependents, and a brief overview of how to implement, customize, or extend them. I personally find line by line code breakdowns to be too, but I'll try to call out important Unity or C# concepts that are used so that you can learn from them. Below is a Code Dependency Hierarchy that highlights the overall **code dependencies**. **Note:** _this is not the same as a GameObject hierarchy. This details dependencies between scripts only._
+Each feature or component of this code will be documented with dependencies, dependents, and a brief overview of how to implement, customize, or extend them. I personally find line by line code breakdowns to be overkill, but I'll try to call out important Unity or C# concepts that are used so that you can learn from them. Below is a Code Hierarchy that highlights how scripts affect one another. _Note: this is not the same as a GameObject hierarchy._ Most scripts are independently functional. That being said, many scripts "affect" other scripts in one way or another. This hierarchy shows what each script current affects and the script functionality will be detailed more thoroughly on individual pages.
 
-# Code Documentation and Dependency Hierarchy
+# Code Documentation and Hierarchy
 
-### Enemy Dependency Hierarchy
+### Enemy Hierarchy
 
 * [Enemy Template](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Template)
     * [Enemy Hook & Enemy Stats System](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Hook-and-Enemy-Stats-System)
