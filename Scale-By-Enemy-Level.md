@@ -10,11 +10,13 @@ There are 3 unique fields that are populated by the Enemy Hook:
 * Gate Jump
     * The exponential multiplier increase for every <Gate> levels
 
+```
 ⌊ ⌋ - round down
 
 % - modulo
 
-(\<Gate Jump\> ^ ⌊\<Character Level\> / \<Gate\>⌋) * (1 + (\<Character Level\> % \<Gate\>) * \<Ramp\>), characterLevel.level / gate) * (1f + (characterLevel.level % gate) * ramp);
+(\<Gate Jump\> ^ ⌊\<Character Level\> / \<Gate\>⌋) * (1 + (\<Character Level\> % \<Gate\>) * \<Ramp\>)
+```
 
 There is one custom method for this script:
 * .Augment() _(invoked by the Enemy Stats System. Calculates and applies the multiplier to the designated child components)_
