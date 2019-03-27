@@ -15,7 +15,7 @@ There are 3 unique fields that are populated by the Enemy Hook:
 
 % - modulo
 
-(\<Gate Jump\> ^ ⌊\<Character Level\> / \<Gate\>⌋) * (1 + (\<Character Level\> % \<Gate\>) * \<Ramp\>)
+(<Gate Jump> ^ ⌊<Character Level> / <Gate>⌋) * (1 + (<Character Level> % <Gate>) * <Ramp>)
 ```
 
 There is one custom method for this script:
