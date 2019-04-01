@@ -136,6 +136,14 @@ Author: ErikOverflow</details>
 
 </details>
 
+Character Loot is a poolable object.
 
+_TODO: Customize loot drop rate on a per-item basis rather than the enemy as a whole._
+
+[Loot Item](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/LootItem.cs) is a new Game Object that can be physically picked up by the player. It is placed on its own layer that does not interact with the enemies so that enemies do not get blocked or stand on top of the enemies.
+
+**Enemy Template** was expanded to contain an array of **Item** drops. A [Character Loot](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterLoot.cs) script was added to the Enemy prefab and added to the **Enemy Hook** script.
+
+**Character Loot** listens to the **Character Health**'s OnDeath event and triggers its _CalculateAndDropLoot()_ method on death. This method gets the loot prefab from the **Object Pool** and defines the position and **Loot Item** template.
 
 Author: ErikOverflow
