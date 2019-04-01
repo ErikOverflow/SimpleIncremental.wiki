@@ -40,7 +40,7 @@ You can avoid code monoliths by coding with [SOLID design principles](https://st
 
 # Epics
 
-### [Enemy Management](https://github.com/ErikOverflow/SimpleIncremental/wiki/EPIC:-Enemy-Management) (curently focusing only on this epic)
+### [Enemy Management](https://github.com/ErikOverflow/SimpleIncremental/wiki/EPIC:-Enemy-Management)
 
 ### [Player Progression](https://github.com/ErikOverflow/SimpleIncremental/wiki/EPIC:-Player-Progression)
 
