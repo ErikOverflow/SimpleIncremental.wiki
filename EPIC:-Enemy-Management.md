@@ -7,6 +7,7 @@ Documentation in the works
 ### Enemy Attacks (In progress by ErikOverflow)
 
 <details><summary>Requirements</summary>
+
 **Requirements**
 
 Enemies can attack 2 ways: Melee and Ranged.
