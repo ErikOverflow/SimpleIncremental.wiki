@@ -2,10 +2,11 @@
 
 ### Spawning enemies (In progress by Raganvald)
 
-Documentation MIA
+Documentation in the works
 
 ### Enemy Attacks (In progress by ErikOverflow)
 
+<details><summary>Requirements</summary>
 **Requirements**
 
 Enemies can attack 2 ways: Melee and Ranged.
@@ -17,6 +18,8 @@ Enemies can attack 2 ways: Melee and Ranged.
 2. Melee - damage is dictated by:
     1. Melee Attack damage
     2. Additionally, melee attacks give knockback.
+
+</details>
 
 ### Enemy On-Hit effects
 
