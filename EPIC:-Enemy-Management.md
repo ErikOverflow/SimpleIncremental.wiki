@@ -4,6 +4,9 @@
 
 Documentation in the works
 
+***
+
+
 ### Enemy Attacks (In progress by ErikOverflow)
 
 <details><summary>Requirements</summary>
@@ -22,6 +25,8 @@ Enemies can attack 2 ways: Melee and Ranged.
 
 </details>
 
+***
+
 ### Enemy On-Hit effects
 
 **Version 1.0**
@@ -31,6 +36,8 @@ A script CharacterHealthEffect subscribes to the CharacterHealth.HealthChanged e
 Depends directly on CharacterHealth and a ParticleSystem being attached and configured to the GameObject.
 
 Author: Raganvald
+
+***
 
 ### Enemy Scaling by Level
 
@@ -116,6 +123,19 @@ Added movementSpeed to enemy template and EnemyHook.
 
 Author: ErikOverflow</details>
 
-### Loot Drop (Assigned to Tesseract)
+***
 
-Documentation MIA
+### Loot Drop
+
+<details><summary>Requirements</summary>
+
+**Requirements**
+
+* Enemies should have a configurable unique loot table. On death of the enemy loot should drop with a random percentage.
+* Loot should convert into a functional inventory item and be added to the player's inventory upon touching it.
+
+</details>
+
+
+
+Author: ErikOverflow
