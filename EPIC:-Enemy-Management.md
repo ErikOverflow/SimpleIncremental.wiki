@@ -7,7 +7,7 @@ Documentation in the works
 ***
 
 
-### Enemy Attacks (In progress by ErikOverflow)
+### Enemy Attacks
 
 <details><summary>Requirements</summary>
 
@@ -70,6 +70,24 @@ Author: ErikOverflow
 
 ### Enemy Movement
 
+<details><summary>Requirements</summary>
+
+* Enemies should stand still when there are no targets. If there is a current target, the enemy should begin moving and continue moving at a configurable move speed.
+
+* Enemies should not have immediate response times. They should have a configurable delay in changing their movement direction.
+
+</details>
+
+[Enemy Movement](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyMovement.cs) depends on **Enemy Targeting** to get its target. _OnNewTargetAcquired_ triggers _StartChasing()_, and _OnTargetLost_ triggers _StopChasing()_.
+
+Configurable Fields:
+
+* Move Speed
+* Response Time
+
+_ChaseTarget()_ is a coroutine that runs every _Response Time_seconds and redirects the enemy towards its target.
+
+<details><summary>Past Versions</summary>
 **Version 0.1**
 
 Movement.cs is a Monobehaviour with inspector configurable **target** and **terminationDistance**. Any GameObject with a Movement script attached can be triggered to start movement by calling movementComponent.StartMovement(). The enemy will continue to move until it reaches the terminationDistance from its target. It will then invoke the OnMovementFinished event.
@@ -81,6 +99,8 @@ Movement.cs is a Monobehaviour with inspector configurable **target** and **term
 --Possible future iterations: Use rigidbody2D and colliders with a velocity to automatically stop movement upon collision with player.
 
 Author: Voley
+
+</details>
 
 ***
 
