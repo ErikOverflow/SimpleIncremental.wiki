@@ -78,12 +78,24 @@ Author: ErikOverflow
 
 </details>
 
-[Enemy Movement](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyMovement.cs) depends on **Enemy Targeting** to get its target. _OnNewTargetAcquired_ triggers _StartChasing()_, and _OnTargetLost_ triggers _StopChasing()_.
+Dependencies:
+
+* Enemy Targeting
+    * On New Target Acquired
+    * On Target Lost
+
+Methods:
+
+* Stop Chasing
+* Start Chasing
+* Chase Target
 
 Configurable Fields:
 
 * Move Speed
 * Response Time
+
+[Enemy Movement](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyMovement.cs) depends on **Enemy Targeting** to get its target. _OnNewTargetAcquired_ triggers _StartChasing()_, and _OnTargetLost_ triggers _StopChasing()_.
 
 _ChaseTarget()_ is a coroutine that runs every _Response Time_seconds and redirects the enemy towards its target.
 
