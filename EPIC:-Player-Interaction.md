@@ -75,5 +75,3 @@ It is important that all game logic be based on time (coroutines with a WaitForS
 
 1. Ability to upgrade player's stats further for in-game currency.
 2. Serialize upgrade stats to a file on change.
-
-_Note_: Do not beging this feature until primitive upgrade logic is created.
