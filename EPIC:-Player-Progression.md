@@ -51,3 +51,21 @@ The [Player Scale By Level](https://github.com/ErikOverflow/SimpleIncremental/bl
 3. Add consumable "Potion" item to heal the player.
 
 </details>
+
+_TODO: Create unique item instance types for each template, and create a contructor for each scriptable item type that maps the generic item values to unique values._
+
+Dependencies:
+* None
+
+Methods:
+* Equip Weapon (Moves/swaps the parameter weapon to the weapon slot)
+* Add Item to Inventory (Adds item to inventory)
+
+Events:
+* Item Equipped (triggers re-hooking and re-applying player stat augments and templates)
+
+[Player Inventory](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/PlayerInventory.cs) contains a list of [Item Instances](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/ScriptableObjects/Item.cs). **Item Instances** are a generic representation of items for saving/loading. **Item** is the derivable scriptable object that contains unique template values and functionality. This is derived to achieve more granular/specific item types. All derived types can be found in the folder structure [Items](https://github.com/ErikOverflow/SimpleIncremental/tree/master/Simple%20Incremental/Assets/Scripts/ScriptableObjects/Items).
+
+Player Inventory tracks each equippable item type as a public field (i.e. Weapon).
+
+Unique item types can be created by deriving from Item, or any of its child classes. There should be no need to modify any pre-existing scripts to implement a unique item extension.
