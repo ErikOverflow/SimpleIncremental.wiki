@@ -4,11 +4,10 @@ Prior to diving in, consider checking out one of [Unity's tutorials](https://uni
 ***
 
 ## How do I read this documentation?
-Each feature or component of this code will be documented with dependencies, dependents, and a brief overview of how to implement, customize, or extend them. I personally find line by line code breakdowns to be overkill, but I'll try to call out important Unity or C# concepts that are used so that you can learn from them. 
 
-First you will see a list of Epics. These are the individual components of the project. Each epic is broken down into features and documented briefly with dependencies, methods, and events, as well as how it interacts with other scripts.
+First you will see a list of Epics. These are the individual components of the project. Each epic is broken down into features and documented briefly with dependencies, methods, and events, as well as how it interacts with other scripts. For extendable or project specific scripts there will be a brief overview of how to implement, customize, or extend them.
 
-Below is a Code Hierarchy that highlights how scripts affect one another. _Note: this is not the same as a GameObject hierarchy._ Most scripts are independently functional. That being said, many scripts "affect" other scripts in one way or another. This hierarchy shows what each script current affects and the script functionality will be detailed more thoroughly on individual pages.
+Below is a Code Hierarchy that highlights how scripts affect one another. _Note: this is not the same as a GameObject hierarchy._ Most scripts are independently functional. That being said, many scripts "affect" other scripts in one way or another. This hierarchy shows what each script currently affects and the script functionality will be detailed more thoroughly on individual pages.
 
 ***
 
