@@ -9,6 +9,10 @@ Documentation in the works
 
 ### Enemy Attacks
 
+_TODO: Create Enemy Targeting feature documentation_
+
+_TODO: Create Projectile documentation_
+
 <details><summary>Requirements</summary>
 
 **Requirements**
@@ -24,6 +28,41 @@ Enemies can attack 2 ways: Melee and Ranged.
     2. Additionally, melee attacks give knockback.
 
 </details>
+
+Dependencies:
+* Enemy Targeting
+* Object Pooler
+* Projectile
+
+Methods:
+* Start Firing
+* Stop Firing
+
+Events:
+* None
+
+[Enemy Attack Ranged](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyAttackRanged.cs) listens to **Enemy Targeting**'s events to know whether to shoot or stop shooting. _OnNewTargetAcquired_ triggers the _Start Firing_ method, and _OnTargetLost_ triggers the _Stop Firing_ method.
+
+The _Attack_ coroutine runs continuously after _Start Firing_, shooting a projectile every cycle with a WaitForSeconds delay. The cycle delay is determined by the _Reload Time_ field. 
+
+To shoot a [Projectile](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Projectile.cs): a projectile prefab is pulled from the **Object Pooler**, configured with the values defined in the Enemy Template, and then launched.
+
+***
+
+### Projectiles
+
+Dependencies:
+* None
+
+Methods:
+* Launch
+
+Events:
+* None
+
+[Projectile](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Projectile.cs) is a generic class that deals damage to any **Character Health** components that overlap its trigger collider throughout its lifetime. In order for another class to use projectiles it only needs access to the _Launch_ method. This allows any class to instantiate a Projectile prefab and launch it with parameters that affect its damage, speed, lifetime, etc. Projectiles do not need to be object pooled, but projectiles are typically the most commonly created and destroyed items in this game. As a result, it is recommended to not instantiate projectiles as standalone objects, but instead from a prefab through the Object Pooler.
+
+Projectiles are not type-specific, meaning the projectile pool is shared by enemies/players alike. The projectile layer and the physics matrix determines what entities it can interact with. This prevents enemy projectiles from damaging other enemies, and player projectiles from damaging other players.
 
 ***
 
