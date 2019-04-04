@@ -76,7 +76,9 @@ Configurable Fields:
 
 The _Attack_ coroutine runs continuously after _Start Firing_, shooting a projectile every cycle with a WaitForSeconds delay. The cycle delay is determined by the _Reload Time_ field.
 
-To shoot a [Projectile](#Projectiles): a projectile prefab is pulled from the **Object Pooler**, configured with the values defined in the Enemy Template, and then launched.
+To shoot a [Projectile](#Projectiles): a projectile prefab is pulled from the **Object Pooler**, configured, and then launched.
+
+_Note: In this project, the **Enemy Hook** configures most of the fields for this class._
 
 ***
 
@@ -97,6 +99,8 @@ Configurable Fields:
 
 [Enemy Attack Melee](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyAttackMelee.cs) is simply a collider that deals damage to any **Character Health** components it collides with. A knockback force is applied to both the target and this object's rigidbodies if they exist.
 
+_Note: In this project, the **Enemy Hook** configures most of the fields for this class._
+
 ***
 
 ### Projectiles
@@ -108,6 +112,9 @@ Methods:
 * Launch
 
 Events:
+* None
+
+Configurable Fields:
 * None
 
 [Projectile](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Projectile.cs) is a generic class that deals damage to any **Character Health** components that overlap its trigger collider throughout its lifetime. In order for another class to use projectiles it only needs access to the _Launch_ method. This allows any class to instantiate a Projectile prefab and launch it with parameters that affect its damage, speed, lifetime, etc. Projectiles do not need to be object pooled, but projectiles are typically the most commonly created and destroyed items in this game. As a result, it is recommended to not instantiate projectiles as standalone objects, but instead from a prefab through the Object Pooler.
@@ -142,6 +149,11 @@ Methods:
 Events:
 * None
 
+Configurable Fields:
+* Ramp
+* Gate
+* Gate Jump
+
 [Enemy Scale By Level](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyScaleByLevel.cs) derives from the abstract class **Stat Augment** and is attached to the Enemy GameObject. This allows the Enemy Stats System to run it whenever _ApplyAugments()_ is invoked.
 
 Scaling follows a linear difficulty increase for each level (Ramp). After a specified number of levels (Gate) the linear component resets back to 0 and instead the difficulty difficulty jumps by a larger number (Gate Jump). A multiplier is created from this method and multiplied by the stats specified in Scale By Enemy Level (Gold Drop and Character Health).
@@ -164,6 +176,8 @@ Multiplier for the first 10 levels assuming Gate = 5, Ramp = 0.1, and Gate Jump 
 | 10    	| 4          	|
 
 This is an initial implementation of leveling and will likely be deprecated for a more elegant solution in the future.
+
+_Note: In this project, the **Enemy Hook** configures most of the fields for this class._
 
 Author: ErikOverflow
 
@@ -191,7 +205,6 @@ Events:
 * None
 
 Configurable Fields:
-
 * Move Speed
 * Response Time
 
@@ -216,13 +229,13 @@ Author: Voley
 
 ***
 
-### Dynamic Enemies
+### Dynamic Enemies (Enemy Stats System and Enemy Hook)
 
 **Version 1.0**
 
-All enemy initialization logic is now controlled by an EnemyStatsSystem, an EnemyHook, and a series of StatAugments. The EnemyStatsSystem contains a reference to the EnemyHook all StatAugment components (ordered by priority) attached to the enemy. 
+All enemy initialization logic is now controlled by an [Enemy Stats System](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyStatsSystem.cs), an [Enemy Hook](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyHook.cs), and a series of [Stat Augment](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Abstracts/StatAugment.cs)s. The **Enemy Stats System** contains a reference to the **Enemy Hook** and all **Stat Augment** components (ordered by priority) attached to the enemy. 
 
-Enemy Templates contain a Sprite, Name, and any "base data" for the Enemy's stats.
+[Enemy Template](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/ScriptableObjects/EnemyTemplate.cs)s contain a Sprite, Name, and any "base data" for the Enemy's stats.
 
 When "ApplyAugments" is invoked from the StatsSystem, the EnemyHook will use the template populate all of the base stats for that enemy. Then augments are run in order of priority on the stats to "augment" them to their final state. Augments can also be applied outside of runtime by clicking the "ReCalculate Stats" button on the EnemyStatsSystem script.
 
