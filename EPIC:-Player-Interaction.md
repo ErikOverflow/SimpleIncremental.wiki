@@ -2,7 +2,11 @@
 
 ***
 
-### Shooting Projectiles (Attacking)
+### Shooting Projectiles (Weapon Ranged Controller)
+
+_TODO: Document Player Stats System_
+_TODO: Document Player Hook_
+_TODO: Document Weapon Hook_
 
 <details><summary>Requirements</summary>
 
@@ -20,26 +24,28 @@
 
 **Version 1.0**
 
-This uses dynamic object pooling for projectiles.
-
-Weapons in general:
-
-* Ranged Weapons shoot in the direction of a mouse-click. A projectile object is pulled from the object pool and launched in that direction. The object pool will auto-generate a projectile object if none are available.
-
-* Melee Weapons keep track of any enemies in the melee weapon collider (a rectangle in front of the player). If an enemy is in the collider when the player clicks, then it takes damage based on the weapon stats
-
-Calculating Weapon stats:
-
-**The [PlayerStatsSystem](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/PlayerStatsSystem.cs) handles initializing and modifying the weapon stats based on scripts attached and templates assigned in the hook.**
-
-1. ApplyAugments() is called externally via a GameEventListener and an event (for equipment changed, etc.)
-2. The [WeaponHook](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/WeaponHook.cs) initializes the weapon components based on the template assigned.
-3. All StatAugment scripts attached to the GameObject are iterated in order of priority and applied.
-
 Dependencies:
-* WeaponHook depends on the available Weapon implementations (Like WeaponProjectile and WeaponMelee).
-* WeaponHook hooks the template into its required components, so any components required by any weapon templates should be attached to the WeaponHook. Null checks are using in place of RequireComponent so that it is possible to remove these components without adverse effects (making the existence of weapon implementations a one-way dependency, rather than two-ways)
-* StatAugment implementations depend on a StatsSystem to be applied
+* Object Pooler (optional)
+* Projectile
+
+Methods:
+* None
+
+Events:
+* None
+
+Configurable Fields:
+* Projectile Sprite
+* Damage
+* Falloff Time (lifetime of projectiels before disappearing)
+* Max Hits (maximum number of enemies a projectile can hit before disappearing)
+* Projectile Speed
+* Projectile Prefab
+* Layer (layer on which the projectile should be instantiated. i.e. Player Projectile)
+
+[Weapon Ranged Controller](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/WeaponRangedController.cs) listens for player input (currently the left mouse button). On player input a projectile is pulled from the **Object Pooler** and configured, placed on the correct layer, then launched.
+
+_Note: In this project, the Weapon Hook configures most of the fields for this class.
 
 ***
 
