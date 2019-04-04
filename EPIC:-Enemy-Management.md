@@ -117,7 +117,7 @@ Events:
 Configurable Fields:
 * None
 
-[Projectile](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Projectile.cs) is a generic class that deals damage to any **Character Health** components that overlap its trigger collider throughout its lifetime. In order for another class to use projectiles it only needs access to the _Launch_ method. This allows any class to instantiate a Projectile prefab and launch it with parameters that affect its damage, speed, lifetime, etc. Projectiles do not need to be object pooled, but projectiles are typically the most commonly created and destroyed items in this game. As a result, it is recommended to not instantiate projectiles as standalone objects, but instead from a prefab through the Object Pooler.
+[Projectile](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Projectile.cs) is a generic class that deals damage to any **Character Health** components that overlap its trigger collider throughout its lifetime. In order for another class to use projectiles it only needs access to the _Launch_ method. This allows any class to instantiate a Projectile prefab and launch it with parameters that affect its damage, speed, lifetime, etc. Projectiles do not need to be object pooled, but projectiles are typically the most commonly created and destroyed items in this game. As a result, it is recommended to not instantiate projectiles as standalone objects, but instead from a prefab through the **Object Pooler**.
 
 Projectiles are not type-specific, meaning the projectile pool is shared by enemies/players alike. The projectile layer and the physics matrix determines what entities it can interact with. This prevents enemy projectiles from damaging other enemies, and player projectiles from damaging other players.
 
@@ -208,7 +208,7 @@ Configurable Fields:
 * Move Speed
 * Response Time
 
-[Enemy Movement](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyMovement.cs) reads its target from **Enemy Targeting**. **Enemy Movement** also subscribes to **Enemy Targeting**'s _OnNewTargetAcquired_ and _OnTargetLost_ events to trigger _Start Chasing_ and _Stop Chasing_.
+[Enemy Movement](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyMovement.cs) reads its target from **Enemy Targeting**. **Enemy Movement** also subscribes to **Enemy Targeting**'s _OnNewTargetAcquired_ and _OnTargetLost_ events to trigger _Start ****Chasing_ and _Stop Chasing_.
 
 _ChaseTarget()_ is a coroutine that runs every _Response Time_seconds and redirects the enemy towards its target.
 
