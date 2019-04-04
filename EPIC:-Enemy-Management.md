@@ -1,8 +1,25 @@
 # Features
 
-### Spawning enemies (In progress by Raganvald)
+### Spawning enemies
 
-Documentation in the works
+_TODO: Document triggers_
+
+Dependencies:
+* Trigger
+* Object Pooler (optional)
+
+Methods:
+* Start Spawning
+* Spawn Object (Virtual, can be extended or overwritten by derived class)
+
+Events:
+* None
+
+[Spawn Point](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/SpawnPoint.cs) listens to a list of **Trigger**s. When a trigger is pressed, _Start Spawning_ initiates the _Spawn Enemies Control_ coroutine.
+
+Every _Spawn Delay_ seconds the coroutine runs the _Spawn Object_ method. This pulls an _Enemy_ prefab from the **Object Pooler** and initializes its values based on the **Spawn Point**'s _Enemy Template_ field, then it sets the enemy as active. The _Spawn Object_ method is virtual method that enables you to override and customize your own spawning solution while still keeping the core functionality. An example of this can be found in [Spawn Point Random Borders](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/SpawnPointRandomBorders.cs) that spawns enemies at the edge of the screen "Space Invader" style.
+
+Once a spawner has started spawning enemies, it can only be stopped two ways: it has spawned its maximum number of enemies, the gameObject is deactivated/destroyed.
 
 ***
 
@@ -29,7 +46,7 @@ Enemies can attack 2 ways: Melee and Ranged.
 
 Dependencies:
 * Enemy Targeting
-* Object Pooler
+* Object Pooler (optional)
 * Projectile
 
 Methods:
