@@ -3,6 +3,7 @@
 ***
 
 ### Leveling
+_TODO: Rewrite documentation
 
 _TODO: Add a "LevelUp()" method to the CharacterLevel script that raises the event. Call the method from PlayerProgression. StatsSystems should subscribe to the CharacterLevel event directly rather than using GameEventListeners and external configuration (this is not a configuration that needs to be available to a designer and obfuscates the code)._
 
