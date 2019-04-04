@@ -32,7 +32,7 @@ Once a spawner has started spawning enemies, it can only be stopped two ways: it
 
 ### Enemy Attack Ranged
 
-_TODO: Document Enemy Targeting _
+_TODO: Document Enemy Targeting_
 
 <details><summary>Requirements</summary>
 
