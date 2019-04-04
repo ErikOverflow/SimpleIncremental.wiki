@@ -26,7 +26,7 @@ Once a spawner has started spawning enemies, it can only be stopped two ways: it
 
 ### Enemy Attacks
 
-_TODO: Document Enemy Targeting feature documentation_
+_TODO: Document Enemy Targeting _
 
 <details><summary>Requirements</summary>
 
