@@ -15,6 +15,12 @@ Methods:
 Events:
 * None
 
+Configurable Fields:
+* Triggers
+* Spawn Delay
+* Maximum Spawns
+* Object Prefab (object to spawn)
+
 [Spawn Point](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/SpawnPoint.cs) listens to a list of **Trigger**s. When a trigger is pressed, _Start Spawning_ initiates the _Spawn Enemies Control_ coroutine.
 
 Every _Spawn Delay_ seconds the coroutine runs the _Spawn Object_ method. This pulls an _Enemy_ prefab from the **Object Pooler** and initializes its values based on the **Spawn Point**'s _Enemy Template_ field, then it sets the enemy as active. The _Spawn Object_ method is virtual method that enables you to override and customize your own spawning solution while still keeping the core functionality. An example of this can be found in [Spawn Point Random Borders](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/SpawnPointRandomBorders.cs) that spawns enemies at the edge of the screen "Space Invader" style.
@@ -24,7 +30,7 @@ Once a spawner has started spawning enemies, it can only be stopped two ways: it
 ***
 
 
-### Enemy Attacks
+### Enemy Attack Ranged
 
 _TODO: Document Enemy Targeting _
 
@@ -56,13 +62,40 @@ Methods:
 Events:
 * None
 
+Configurable Fields:
+* Projectile Sprite
+* Damage
+* Fall Off Time (time in seconds before projectile disappears)
+* Max Penetrations (number of enemies a single projectile can hit before disappearing)
+* Projectile Speed
+* Reload Time
+* Projectile Prefab
+* Layer (layer that the projectile should be instantiated on. i.e. Enemy Projectile)
+
 [Enemy Attack Ranged](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyAttackRanged.cs) listens to **Enemy Targeting**'s events to know whether to shoot or stop shooting. _OnNewTargetAcquired_ triggers the _Start Firing_ method, and _OnTargetLost_ triggers the _Stop Firing_ method.
 
 The _Attack_ coroutine runs continuously after _Start Firing_, shooting a projectile every cycle with a WaitForSeconds delay. The cycle delay is determined by the _Reload Time_ field.
 
 To shoot a [Projectile](#Projectiles): a projectile prefab is pulled from the **Object Pooler**, configured with the values defined in the Enemy Template, and then launched.
 
-[Enemy Attack Melee](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyAttackMelee.cs) is simply a collider that deals damage to any **Character Health** components it collides with.
+***
+
+### Eenmy Attack Melee
+
+Dependencies:
+* None
+
+Methods:
+* None
+
+Events:
+* None
+
+Configurable Fields:
+* Damage
+* Punch Force (knockback force applied to object who is hit)
+
+[Enemy Attack Melee](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyAttackMelee.cs) is simply a collider that deals damage to any **Character Health** components it collides with. A knockback force is applied to both the target and this object's rigidbodies if they exist.
 
 ***
 
