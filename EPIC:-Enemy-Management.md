@@ -212,7 +212,7 @@ Configurable Fields:
 
 [Enemy Movement](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyMovement.cs) reads its target from **Enemy Targeting**. **Enemy Movement** also subscribes to **Enemy Targeting**'s _OnNewTargetAcquired_ and _OnTargetLost_ events to trigger _Start ****Chasing_ and _Stop Chasing_.
 
-_ChaseTarget()_ is a coroutine that runs every _Response Time_seconds and redirects the enemy towards its target.
+_ChaseTarget()_ is a coroutine that runs every _Response Time_ seconds and redirects the enemy towards its target.
 
 <details><summary>Past Versions</summary>
 **Version 0.1**
