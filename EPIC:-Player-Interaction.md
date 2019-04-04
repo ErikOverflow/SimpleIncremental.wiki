@@ -75,6 +75,8 @@ _Note: In this project, the Weapon Hook configures most of the fields for this c
 
 ### Pausing
 
+_TODO: Migrate pausing to a singleton GameState manager to allow more complex pausing functionality_
+
 <details><summary>Requirements</summary>
 **Requirements:**
 
