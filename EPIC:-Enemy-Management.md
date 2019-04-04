@@ -105,6 +105,8 @@ _Note: In this project, the **Enemy Hook** configures most of the fields for thi
 
 ### Projectiles
 
+_TODO: Document Object Pooler_
+
 Dependencies:
 * None
 
