@@ -87,7 +87,7 @@ It is important that all game logic be based on time (coroutines with a WaitForS
 
 ***
 
-### Inventory Menu (Dependency on Item system)
+### Inventory UI
 
 <details><summary>Requirements</summary>
 **Requirements:**
@@ -97,9 +97,11 @@ It is important that all game logic be based on time (coroutines with a WaitForS
 3. Ability to equip or unequip inventory
 </details>
 
+This menu system was created with significant inspiration from Brackey's inventory video. I do not take credit for this: https://www.youtube.com/watch?v=w6_fetj9PIw
+
 ***
 
-### Upgrade Menu (Dependency on Upgrades)
+### Upgrade Menu (TBD)
 
 **Requirements:**
 
