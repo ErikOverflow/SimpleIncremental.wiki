@@ -2,7 +2,7 @@
 
 ***
 
-### Shooting Projectiles (Weapon Ranged Controller)
+### Player Ranged Attacking
 
 _TODO: Document Player Stats System_
 _TODO: Document Player Hook_
@@ -45,7 +45,27 @@ Configurable Fields:
 
 [Weapon Ranged Controller](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/WeaponRangedController.cs) listens for player input (currently the left mouse button). On player input a projectile is pulled from the **Object Pooler** and configured, placed on the correct layer, then launched.
 
-_Note: In this project, the Weapon Hook configures most of the fields for this class.
+_Note: In this project, the Weapon Hook configures most of the fields for this class._
+
+***
+
+### Player Melee Attacking
+
+Dependencies:
+* None
+
+Methods:
+* Remove Target
+
+Events:
+* None
+
+Configurable Fields:
+* Damage
+
+[Weapon Melee Controller](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/WeaponMeleeController.cs) contains a trigger collider that adds any GameObjects with a **Character Health** component to a list. Additionally, **Weapon Melee Controller** subscribes to any **Character Health** component's _UnTarget_ events. This is so that the controller can recognize when an enemy is no longer targetable (dead, disabled, destroyed). When an enemy leaves the trigger collider or dies, it is removed from the targetable list and the subscription to the _UnTarget_ event is removed. 
+
+On player input (currently the left mouse button), a new array is created from this list of targetable **Character Health**s and iterated calling _TakeDamage()_ for each target. The reason a new array is created is due to the possibility that an enemy dies from damage during the iteration. If an enemy dies from damage, _UnTarget_ subscriber methods are invoked. This results in an immediate change to the list of targetable characters, which will result in errors (you cannot change a list while iterating it).
 
 ***
 
