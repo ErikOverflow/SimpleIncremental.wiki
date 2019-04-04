@@ -45,7 +45,7 @@ Events:
 
 The _Attack_ coroutine runs continuously after _Start Firing_, shooting a projectile every cycle with a WaitForSeconds delay. The cycle delay is determined by the _Reload Time_ field. 
 
-To shoot a [Projectile](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Projectile.cs): a projectile prefab is pulled from the **Object Pooler**, configured with the values defined in the Enemy Template, and then launched.
+To shoot a [Projectile](#Projectiles): a projectile prefab is pulled from the **Object Pooler**, configured with the values defined in the Enemy Template, and then launched.
 
 ***
 
