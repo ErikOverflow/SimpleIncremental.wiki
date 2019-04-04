@@ -99,7 +99,17 @@ Author: Raganvald
 
 **Version 1.0**
 
-A Scale By Enemy Level script was created and added as a StatAugment to be picked up by the EnemyStatsSystem described in the Dynamic Enemies section below.
+Dependencies:
+* Enemy Stats System
+* Character Level
+
+Methods:
+* Augment (overrides Stat Augment)
+
+Events:
+* None
+
+[Enemy Scale By Level](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyScaleByLevel.cs) derives from the abstract class **Stat Augment** and is attached to the Enemy GameObject. This allows the Enemy Stats System to run it whenever _ApplyAugments()_ is invoked.
 
 Scaling follows a linear difficulty increase for each level (Ramp). After a specified number of levels (Gate) the linear component resets back to 0 and instead the difficulty difficulty jumps by a larger number (Gate Jump). A multiplier is created from this method and multiplied by the stats specified in Scale By Enemy Level (Gold Drop and Character Health).
 
@@ -120,6 +130,8 @@ Multiplier for the first 10 levels assuming Gate = 5, Ramp = 0.1, and Gate Jump 
 | 9     	| 2.4        	|
 | 10    	| 4          	|
 
+This is an initial implementation of leveling and will likely be deprecated for a more elegant solution in the future.
+
 Author: ErikOverflow
 
 ***
@@ -135,16 +147,15 @@ Author: ErikOverflow
 </details>
 
 Dependencies:
-
 * Enemy Targeting
-    * On New Target Acquired
-    * On Target Lost
 
 Methods:
-
 * Stop Chasing
 * Start Chasing
 * Chase Target
+
+Events:
+* None
 
 Configurable Fields:
 
