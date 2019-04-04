@@ -11,8 +11,6 @@ Documentation in the works
 
 _TODO: Create Enemy Targeting feature documentation_
 
-_TODO: Create Projectile documentation_
-
 <details><summary>Requirements</summary>
 
 **Requirements**
