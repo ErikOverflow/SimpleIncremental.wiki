@@ -43,9 +43,11 @@ Events:
 
 [Enemy Attack Ranged](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyAttackRanged.cs) listens to **Enemy Targeting**'s events to know whether to shoot or stop shooting. _OnNewTargetAcquired_ triggers the _Start Firing_ method, and _OnTargetLost_ triggers the _Stop Firing_ method.
 
-The _Attack_ coroutine runs continuously after _Start Firing_, shooting a projectile every cycle with a WaitForSeconds delay. The cycle delay is determined by the _Reload Time_ field. 
+The _Attack_ coroutine runs continuously after _Start Firing_, shooting a projectile every cycle with a WaitForSeconds delay. The cycle delay is determined by the _Reload Time_ field.
 
 To shoot a [Projectile](#Projectiles): a projectile prefab is pulled from the **Object Pooler**, configured with the values defined in the Enemy Template, and then launched.
+
+[Enemy Attack Melee](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyAttackMelee.cs) is simply a collider that deals damage to any **Character Health** components it collides with.
 
 ***
 
