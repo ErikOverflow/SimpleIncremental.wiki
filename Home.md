@@ -5,9 +5,7 @@ Prior to diving in, consider checking out one of [Unity's tutorials](https://uni
 
 ## How do I read this documentation?
 
-First you will see a list of Epics. These are the individual components of the project. Each epic is broken down into features and documented briefly with dependencies, methods, and events, as well as how it interacts with other scripts. For extendable or project specific scripts there will be a brief overview of how to implement, customize, or extend them.
-
-Below is a Code Hierarchy that highlights how scripts affect one another. _Note: this is not the same as a GameObject hierarchy._ Most scripts are independently functional. That being said, many scripts "affect" other scripts in one way or another. This hierarchy shows what each script currently affects and the script functionality will be detailed more thoroughly on individual pages.
+First you will see a list of Epics. These are the individual components of the project. Each epic is broken down into features and documented briefly with dependencies, methods, events, configurable fields, and how it interacts with other scripts. For extendable or project specific scripts there will be a brief overview of how to implement, customize, or extend them.
 
 ***
 
@@ -20,36 +18,6 @@ Below is a Code Hierarchy that highlights how scripts affect one another. _Note:
 ### [Saving and level design](https://github.com/ErikOverflow/SimpleIncremental/wiki/EPIC:-Saving-and-Level-Design)
 
 ### [Player Interaction](https://github.com/ErikOverflow/SimpleIncremental/wiki/EPIC:-Player-Interaction)
-
-***
-
-# Code Documentation and Hierarchy
-
-### Enemy Hierarchy
-
-* Character Level
-
-* [Enemy Template](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Template)
-    * [Enemy Hook & Enemy Stats System](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Hook-and-Enemy-Stats-System)
-        * Sprite Renderer
-        * [Character Health](https://github.com/ErikOverflow/SimpleIncremental/wiki/Character-Health)
-        * Character Loot
-        * Enemy Movement
-        * Enemy Attack Ranged
-        * Enemy Attack Melee
-        * All Stat Augments on the GameObject or its children
-
-* [Character Health](https://github.com/ErikOverflow/SimpleIncremental/wiki/Character-Health)
-    * Character Health UI
-    * Character Health Effect
-* [Enemy Targeting](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Targeting)
-    * Enemy Movement
-    * Enemy Attack Ranged
-* [Scale Enemy By Level](https://github.com/ErikOverflow/SimpleIncremental/wiki/Scale-By-Enemy-Level) (Stat Augment) 
-    * Character Health
-    * Character Loot
-    * Enemy Attack Ranged
-    * Enemy Attack Melee
 
 ***
 
