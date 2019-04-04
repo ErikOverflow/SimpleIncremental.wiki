@@ -26,7 +26,7 @@ The [Player Scale By Level](https://github.com/ErikOverflow/SimpleIncremental/bl
 
 ***
 
-### Currency and Upgrades
+### Currency and Upgrades (TBD)
 
 <details><summary>Requirements</summary>
 **Requirements**
