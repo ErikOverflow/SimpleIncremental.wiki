@@ -65,8 +65,11 @@ Methods:
 Events:
 * Item Equipped (triggers re-hooking and re-applying player stat augments and templates)
 
+Configurable Fields:
+* Item Equipped (event)
+
 [Player Inventory](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/PlayerInventory.cs) contains a list of [Item Instances](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/ScriptableObjects/Item.cs). **Item Instances** are a generic representation of items for saving/loading. **Item** is the derivable scriptable object that contains unique template values and functionality. This is derived to achieve more granular/specific item types. All derived types can be found in the folder structure [Items](https://github.com/ErikOverflow/SimpleIncremental/tree/master/Simple%20Incremental/Assets/Scripts/ScriptableObjects/Items).
 
-Player Inventory tracks each equippable item type as a public field (i.e. Weapon).
+Player Inventory tracks each equippable item type as a public field (i.e. Weapon). These fields are NonSerialized to prevent errors caused by the editor creating a non-null, but empty item instance when the game object's inspector is open.
 
 Unique item types can be created by deriving from Item, or any of its child classes. There should be no need to modify any pre-existing scripts to implement a unique item extension.
