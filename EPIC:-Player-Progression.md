@@ -41,7 +41,7 @@ The [Player Scale By Level](https://github.com/ErikOverflow/SimpleIncremental/bl
 
 ***
 
-### Basic Items
+### Basic Items (Player Inventory)
 
 <details><summary>Requirements</summary>
 **Requirements**
