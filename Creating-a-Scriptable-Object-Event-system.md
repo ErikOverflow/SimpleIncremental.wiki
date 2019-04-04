@@ -107,5 +107,3 @@ When the enemie's death goes below 0, a sound should play. Consider trying out o
 ### The old way to trigger events
 
 Prior to the advent of this Scriptable Object event system, the most common way to keep code reasonably decoupled was through singleton managers with delegates/events. Things like inventory change events, enemy deaths, score systems, and more were created through this model, but it required liberal use of singletons and presented its own issues.
-
-## We will extend this system in our next milestone: [Extending Scriptable Object Event system to pass a GameObject](https://github.com/ErikOverflow/SimpleIncremental/wiki/Extending-Scriptable-Event-system-to-pass-parameters)
