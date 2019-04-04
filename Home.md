@@ -9,6 +9,12 @@ First you will see a list of Epics. These are the individual components of the p
 
 ***
 
+# Notable Pages
+
+### [Scriptable Object Event System](https://github.com/ErikOverflow/SimpleIncremental/wiki/Creating-a-Scriptable-Object-Event-system)
+
+### [Enemy Hook and Stats System](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Hook-and-Enemy-Stats-System)
+
 # Epics
 
 ### [Enemy Management](https://github.com/ErikOverflow/SimpleIncremental/wiki/EPIC:-Enemy-Management)
