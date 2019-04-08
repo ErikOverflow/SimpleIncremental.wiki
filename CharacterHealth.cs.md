@@ -16,8 +16,8 @@
 
 ##### Fields:
 
-* health
-* maxHealth
+* **health**
+* **maxHealth**
 
 ##### General Overview:
 
