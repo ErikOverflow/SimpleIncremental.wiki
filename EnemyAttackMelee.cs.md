@@ -2,8 +2,8 @@
 
 * (Initializer) [EnemyHook](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyHook.cs)
 * (Augment) [EnemyScaleByLevel](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyScaleByLevel.cs)
-* (Event-Handler) RigidBody2d
-* (Configuration) Objects that can take damage must currently have a "Player" tag, a CharacterHealth component, and a RigidBody2d that interacts with the Enemy layer. //ToDo - Change to selectable option in inspector rather than hardcoded string.
+* (Event-Handler) RigidBody2d & Collider2d
+* (Configuration) Objects that can take damage must currently have a "Player" tag, a CharacterHealth component, a Collider2d, and a RigidBody2d that interacts with the Enemy layer. //ToDo - Change to selectable option in inspector rather than hardcoded string.
 
 ##### Methods:
 * None
