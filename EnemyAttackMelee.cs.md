@@ -18,4 +18,5 @@
 
 ##### General Overview:
 
-Upon collision with this GameObject's RigidBody2D, **punchForce** is applied the colliding object's RigidBody2d. Additionally, the colliding object's CharacterHealth takes damage via _.TakeDamage(**damage**)_.
+**Damage** and **punchForce** are initialized via the EnemyHook, and augmented by the EnemyScaleByLevel script.
+Upon colliding with another object, **punchForce** is applied to the colliding object's RigidBody2d. Additionally, the colliding object's CharacterHealth takes damage via _.TakeDamage(**damage**)_.
