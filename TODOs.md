@@ -13,3 +13,4 @@
 * Change CharacterHealth's UnTarget to OnDeath with a CharacterHealth parameter
 * Implement a CharacterLevel method-caller for enemies.
 * Change EnemyAttackMelee to **not** use CompareTag and a hardcoded string.
+* Bug-prone in EnemyAttackController at [Line 46](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyAttackRanged.cs#L46). If target dies, then a new target will not be acquired.
