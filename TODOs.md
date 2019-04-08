@@ -1,5 +1,12 @@
 * Need to modify player movement with force, rather than directly setting velocity (since enemies can punch and affect you physically).
-
-* Segregate animators from controller classes. Animator parameters should not act as class variables as it forces a 2 way dependency on the animator. (MAYBE won't do this?)
-
+* Document Triggers
+* Document Enemy Targeting
+* Document Object Pooler
 * Change jumping from  Key reference to use axis from input manager
+* Customize Loot Drop to have item specific loot rates rather than enemy specific.
+* Document Player Stats System
+* Document Player Hook
+* Document Weapon Hook
+* Migrate pausing to a singleton GameState manager to allow more complex pausing functionality
+* Rewrite Player Progression documentation
+* Create unique item instance types for each template, and create a contructor for each scriptable item type that maps the generic item values to unique values.
