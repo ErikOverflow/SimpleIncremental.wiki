@@ -17,4 +17,4 @@
 
 ##### General Overview:
 
-Holds the current level of the character. LevelUp() is called to raise the level of the character by 1.
+Holds the current level of the character. _LevelUp()_ is called to raise the level of the character by 1.
