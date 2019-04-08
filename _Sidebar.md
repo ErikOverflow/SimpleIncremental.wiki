@@ -1,3 +1,1 @@
-Custom
-
-Sidebar
+[Home](https://github.com/ErikOverflow/SimpleIncremental/wiki)
