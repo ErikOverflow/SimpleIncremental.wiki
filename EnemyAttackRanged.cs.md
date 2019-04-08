@@ -1,6 +1,6 @@
 ##### Dependencies:
 
-* (Method-caller) Animator with "AttackRanged" bool parameter
+* (Method-caller) Animator with "AttackRanged" Trigger parameter
 * (Initializer) [EnemyHook](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyHook.cs)
 * (Augment) [EnemyScaleByLevel](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyScaleByLevel.cs)
 * (Targeting) [EnemyTargeting](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyTargeting.cs)
