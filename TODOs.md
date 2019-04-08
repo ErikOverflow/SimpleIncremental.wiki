@@ -11,3 +11,4 @@
 * Rewrite Player Progression documentation
 * Create unique item instance types for each template, and create a contructor for each scriptable item type that maps the generic item values to unique values.
 * Change CharacterHealth's UnTarget to OnDeath with a CharacterHealth parameter
+* Implement a CharacterLevel method-caller for enemies.
