@@ -3,7 +3,7 @@
 * Document Enemy Targeting
 * Document Object Pooler
 * Change jumping from  Key reference to use axis from input manager
-* Customize Loot Drop to have item specific loot rates rather than enemy specific.
+* Customize CharacterLoot to have item specific loot rates rather than enemy specific.
 * Document Player Stats System
 * Document Player Hook
 * Document Weapon Hook
