@@ -11,8 +11,8 @@
 ##### Events:
 
 * _HealthChanged_ - Invoked when damage or healing is done.
-* _OnDeath_ - Invoked when health reaches 0.
-* _UnTarget\<CharacterHealth\>_ - Invoked when health reaches 0. //Name will be changed in future ToDo
+* _OnDeath_ - Invoked when **health** reaches 0.
+* _UnTarget\<CharacterHealth\>_ - Invoked when **health** reaches 0. //Name will be changed in future ToDo
 
 ##### Fields:
 
