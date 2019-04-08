@@ -21,4 +21,4 @@
 
 ##### General Overview:
 
-Items and droprate are determined by the EnemyHook. After the items are initialized, they are augmented by the EnemyScaleByLevel script. The CharacterHealth's OnDeath event triggers the dropping of loot.
+Items and droprate aare initialized by the EnemyHook, then they are augmented by the EnemyScaleByLevel script. The CharacterHealth's OnDeath event triggers the dropping of loot.
