@@ -21,4 +21,4 @@
 
 ##### General Overview:
 
-Holds and maintains the player's current health. If **health** ever goes below 0, it is set to 0. If **health** ever goes above **maxHealth**, it is set to **maxHealth**. This drives the CharacterHealthUI.
+Holds and maintains the player's current health. If **health** ever goes below 0, it is set to 0. If **health** ever goes above **maxHealth**, it is set to **maxHealth**.
