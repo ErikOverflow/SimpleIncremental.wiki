@@ -2,7 +2,6 @@ Copy paste the below code into a new wiki page to use as a template
 
 ***
 <pre>
-```
 ##### Dependencies:
 
 * What this method needs in order to function. _Required Components or Objects_
@@ -22,7 +21,6 @@ Copy paste the below code into a new wiki page to use as a template
 ##### General Overview:
 
 General idea of how the script works. Does not detail the dependencies.
-```
 </pre>
 
 ***
