@@ -19,4 +19,4 @@
 
 ##### General Overview:
 
-The enemy hook initializes the enemy's components with baseline EnemyTemplate values.
+The enemy hook initializes the enemy's components with baseline EnemyTemplate values. If a component is not attached, it is skipped (via a null check). This removes a dependency on having all other component types as required components (and therefore two-way dependencies).
