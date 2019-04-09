@@ -1,5 +1,7 @@
 [Home](https://github.com/ErikOverflow/SimpleIncremental/wiki)
 
+<details><summary>Script Documentation</summary>
+
 <details><summary>General Scripts</summary>
 
 * [Object Pooler](https://github.com/ErikOverflow/SimpleIncremental/wiki/ObjectPooler.cs)
@@ -49,5 +51,7 @@
 * [Inventory UI](https://github.com/ErikOverflow/SimpleIncremental/wiki/InventoryUI.cs)
 * [Player Upgrade Slot](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerUpgradeSlot.cs)
 * [Player Upgrades UI](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerUpgradesUI.cs)
+
+</details>
 
 </details>
