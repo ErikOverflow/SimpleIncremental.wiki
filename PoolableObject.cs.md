@@ -12,7 +12,7 @@
 
 ##### Public Fields:
 
-* **prefab** - prefab 
+* **prefab** - Prefab object used to create this gameObject
 
 ##### General Overview:
 
