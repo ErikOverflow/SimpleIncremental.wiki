@@ -1,5 +1,5 @@
 [Home](https://github.com/ErikOverflow/SimpleIncremental/wiki)
-### Generic Character Scripts
+* Generic Character Scripts
     * [Character Health](https://github.com/ErikOverflow/SimpleIncremental/wiki/CharacterHealth.cs)
     * [Character Health UI](https://github.com/ErikOverflow/SimpleIncremental/wiki/CharacterHealthUI.cs)
     * [Character Level](https://github.com/ErikOverflow/SimpleIncremental/wiki/CharacterLevel.cs)
