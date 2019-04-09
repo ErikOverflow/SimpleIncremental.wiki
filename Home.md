@@ -3,12 +3,6 @@ Prior to diving in, consider checking out one of [Unity's tutorials](https://uni
 
 ***
 
-## How do I read this documentation?
-
-First you will see a list of Epics. These are the individual components of the project. Each epic is broken down into features and documented briefly with dependencies, methods, events, configurable fields, and how it interacts with other scripts. For extendable or project specific scripts there will be a brief overview of how to implement, customize, or extend them.
-
-***
-
 # Notable Pages
 
 ### [Scriptable Object Event System](https://github.com/ErikOverflow/SimpleIncremental/wiki/Creating-a-Scriptable-Object-Event-system)
