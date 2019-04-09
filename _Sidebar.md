@@ -1,5 +1,10 @@
 [Home](https://github.com/ErikOverflow/SimpleIncremental/wiki)
 
+<details><summary>General Scripts</summary>
+
+* [Projectile](https://github.com/ErikOverflow/SimpleIncremental/wiki/Projectile.cs)
+
+</details>
 <details><summary>Generic Character Scripts</summary>
 
 * [Character Health](https://github.com/ErikOverflow/SimpleIncremental/wiki/CharacterHealth.cs)
