@@ -24,4 +24,4 @@
 
 ##### General Overview:
 
-When a player collides with a configured trigger _StartSpawning_ is invoked. The basic SpawnPoint.cs spawns enemies every **spawnDelay** seconds, but this can be derived and the _SpawnObject()_ method can be overridden to spawn and configure any prefab object. It is reccommended to take advantage of the ObjectPooler.
+When a player collides with a configured trigger _StartSpawning_ is invoked. The basic SpawnPoint.cs spawns enemies every **spawnDelay** seconds, but this can be derived and the _SpawnObject()_ method can be overridden to spawn and configure any prefab object. It is recommended to take advantage of the ObjectPooler.
