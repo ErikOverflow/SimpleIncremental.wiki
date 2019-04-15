@@ -1,6 +1,7 @@
 ##### Dependencies:
 
 * [Trigger](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Trigger.cs)
+* [ObjectPooler](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/ObjectPooler.cs)
 
 ##### PublicMethods:
 
@@ -17,9 +18,10 @@
 ##### Inspector Fields:
 
 * **objectPrefab** - Object that will be spawned.
-
-_TODO: Continue documentation_
+* **maximumSpawns** - Maximum number of objects this Spawn Point can spawn
+* **spawnDelay** - Seconds between spawn.
+* **triggers** - Array of all triggers that can initiate spawning.
 
 ##### General Overview:
 
-General idea of how the script works. Does not detail the dependencies.
+When a player collides with a configured trigger _StartSpawning_ is invoked. The basic SpawnPoint.cs spawns enemies every **spawnDelay** seconds, but this can be derived and the _SpawnObject()_ method can be overridden to spawn and configure any prefab object. This automatically takes advantage of the ObjectPooler.
