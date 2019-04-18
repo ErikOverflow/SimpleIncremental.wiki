@@ -1,6 +1,6 @@
 [Home](https://github.com/ErikOverflow/SimpleIncremental/wiki)
 
-<details><summary>Script Documentation</summary>
+Script Documentation
 
 <details><summary>General Scripts</summary>
 
@@ -51,7 +51,5 @@
 * [Inventory UI](https://github.com/ErikOverflow/SimpleIncremental/wiki/InventoryUI.cs)
 * [Player Upgrade Slot](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerUpgradeSlot.cs)
 * [Player Upgrades UI](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerUpgradesUI.cs)
-
-</details>
 
 </details>
