@@ -1,9 +1,6 @@
 ##### Dependencies:
 
-* (Initializer) [EnemyHook](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyHook.cs)
-* (Augment) [EnemyScaleByLevel](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyScaleByLevel.cs)
 * (Event-Handler) [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterHealth.cs)
-* (Object Pool) [ObjectPooler](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/ObjectPooler.cs)
 
 ##### Methods:
 
@@ -21,4 +18,4 @@
 
 ##### General Overview:
 
-Items and droprate are initialized by the EnemyHook, then they are augmented by the EnemyScaleByLevel script. The CharacterHealth's OnDeath event triggers the dropping of loot.
+The CharacterHealth's OnDeath event triggers the dropping of loot.
