@@ -1,12 +1,11 @@
-##### Dependencies:
+##### Dependencies (What do I need to include to use this script in another projec?):
 
 * [PlayerTemplate](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/ScriptableObjects/PlayerTemplate.cs)
 * [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterHealth.cs)
-* [PlayerWeaponHook](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/PlayerWeaponHook.cs)
 
-##### PublicMethods:
+##### Public Methods:
 
-* _Hook()_ - Initializes the player component's base values.
+* _Hook()_ - Initializes the baseline values of the player's components
 
 ##### Public Events:
 
@@ -14,14 +13,8 @@
 
 ##### Configurable Fields:
 
-* **playerTemplate** - Scriptable object that defines the base values for the gameObject's components.
+* **PlayerTemplate** - The template that defines the Player's baseline values
 
 ##### General Overview:
 
-This script gets components attached to the gameObject and sets their base values based on a template.
-
-##### Example:
-
-I have 2 classes to select for my character: A Mage or a Paladin. These are playerTemplate scriptable objects.
-
-If I pick Mage, my base health will be lower than if I had picked Paladin. The PlayerHook initializes the base health (and default weapon) values based on the template selected.
+Initializes the baseline values of the Player's components.
