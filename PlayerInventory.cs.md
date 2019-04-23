@@ -5,15 +5,16 @@
 ##### PublicMethods:
 
 * _AddItemToInventory(ItemInstance item)_ - Adds the item to the player's inventory. 
-* _EquipWeapon(ItemInstance weapon)_ - Adds the item to the weapon slot.
+* TODO: Update the individual Item Equipment methods to be instance type specific.
 
 ##### Public Events:
 
-* _Event_ - trigger point for event
+* _OnItemEquipped_ - Triggers when an item is equipped or unequipped
 
 ##### Public Fields:
 
-* **OnItemEquipped** - Triggers when an item is equipped or unequipped
+* **items** - Player's current inventory of unequipped items
+* **weapon** - Currently equipped weapon
 
 ##### General Overview:
 
