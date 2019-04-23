@@ -38,7 +38,7 @@ Script Documentation
 * [Player Hook](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerHook.cs)
 * [Player Inventory](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerInventory.cs)
 * [Player Movement Controller](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerMovementController.cs)
-* [Player Progression](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerProgression.cs)
+* [Player Level](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerLevel.cs)
 * [Player Scale By Level](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerScaleByLevel.cs)
 * [Player Stats System](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerStatsSystem.cs)
 * [Player Hook](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerHook.cs)
