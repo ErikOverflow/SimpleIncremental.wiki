@@ -47,9 +47,9 @@ Script Documentation
 
 <details><summary>UI Scripts</summary>
 
-* [Inventory Slot](https://github.com/ErikOverflow/SimpleIncremental/wiki/InventorySlot.cs)
-* [Inventory UI](https://github.com/ErikOverflow/SimpleIncremental/wiki/InventoryUI.cs)
-* [Player Upgrade Slot](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerUpgradeSlot.cs)
-* [Player Upgrades UI](https://github.com/ErikOverflow/SimpleIncremental/wiki/PlayerUpgradesUI.cs)
+* [UI Inventory Slot](https://github.com/ErikOverflow/SimpleIncremental/wiki/UIInventorySlot.cs)
+* [UI Inventory Panel](https://github.com/ErikOverflow/SimpleIncremental/wiki/UIInventoryPanel.cs)
+* [UI Upgrade Slot](https://github.com/ErikOverflow/SimpleIncremental/wiki/UIUpgradeSlot.cs)
+* [UI Upgrade Panel](https://github.com/ErikOverflow/SimpleIncremental/wiki/UIUpgradePanel.cs)
 
 </details>
