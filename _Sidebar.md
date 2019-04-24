@@ -53,3 +53,5 @@ Script Documentation
 * [UI Upgrade Panel](https://github.com/ErikOverflow/SimpleIncremental/wiki/UIUpgradePanel.cs)
 
 </details>
+
+[Erik's ongoing laundry list of TODOs that he doesn't want to create issues for](https://github.com/ErikOverflow/SimpleIncremental/wiki/Erik's-notes-for-future-dev)
