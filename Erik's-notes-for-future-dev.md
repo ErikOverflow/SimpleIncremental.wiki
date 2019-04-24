@@ -5,7 +5,7 @@ https://github.com/ErikOverflow/SimpleIncremental/blob/37928c1b8e3d719792afb28ab
 
 UIInventoryPanel.cs can cause a performance bottleneck is too many items are picked up all at once (each triggering the UI to be updated). To fix this:
 
-- Implement a "SetDirty" flag to update the UI the next time is opened, rather than immediately upon item pickup.
+- Implement a "Dirty" flag to update the UI the next time is opened, rather than immediately upon item pickup.
 
 EnemyAttackMelee.cs had this marked on it: //ToDo - Change tag functionality to selectable option in inspector rather than a hardcoded string. Alternatively, modify phsyics matrix to only allow interaction with player layer.
 
