@@ -2,3 +2,7 @@ https://github.com/ErikOverflow/SimpleIncremental/blob/37928c1b8e3d719792afb28ab
 
 - Remove the null check and instead call item?.Clicked()
 - Change .Clicked() to .Use()
+
+UIInventoryPanel.cs can cause a performance bottleneck is too many items are picked up all at once (each triggering the UI to be updated). To fix this:
+
+-Implement a "SetDirty" flag to update the UI the next time is opened, rather than immediately upon item pickup.
