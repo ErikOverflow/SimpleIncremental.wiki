@@ -1,21 +1,25 @@
-##### Dependencies:
+### Script: [SpawnPoint.cs](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/SpawnPoint.cs)
 
-* [Trigger](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Trigger.cs)
-* [ObjectPooler](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/ObjectPooler.cs)
+***
+
+##### Dependencies (What do I need to include to use this script in another project?):
+
+* [Trigger](https://github.com/ErikOverflow/SimpleIncremental/wiki/Trigger.cs)
+* [ObjectPooler](https://github.com/ErikOverflow/SimpleIncremental/wiki/ObjectPooler.cs)
 
 ##### PublicMethods:
 
 
 * _StartSpawning(GameObject go)_ - Currently public, should be protected instead. This is only needed by internal methods and derived classes.
-* _SpawnObject()_ Spawns the configured **objectPrefab**. This can be overridden by a derived class to make a unique implementation.
-* _SpawnEnemiesControl()_ Coroutine that spawns an object every **spawnDelay** seconds. Should be refactored to a more generic name.
+* _SpawnObject()_ - Spawns the configured **objectPrefab**. This can be overridden by a derived class to make a unique implementation.
+* _SpawnEnemiesControl()_ - Coroutine that spawns an object every **spawnDelay** seconds. Should be refactored to a more generic name.
 
 
 ##### Public Events:
 
 * None
 
-##### Inspector Fields:
+##### Configurable Fields:
 
 * **objectPrefab** - Object that will be spawned.
 * **maximumSpawns** - Maximum number of objects this Spawn Point can spawn
