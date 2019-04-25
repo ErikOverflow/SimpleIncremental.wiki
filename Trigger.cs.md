@@ -8,7 +8,7 @@
 
 ##### Public Events:
 
-* _OnTriggered(GameObject go)_ - When triggered is tripped. Passes the triggering object to subscribers as a parameter.
+* _OnTriggered(GameObject go)_ - When triggered is tripped, passes the triggering object to subscribers as a parameter.
 
 ##### Public Fields:
 
