@@ -14,7 +14,7 @@
 
 * None
 
-##### Public Fields:
+##### Configurable Fields:
 
 * **prePooledObjects** - List of objects and their count that are instantiated and added to the pool on load.
 
