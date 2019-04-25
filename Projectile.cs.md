@@ -2,6 +2,10 @@
 
 ***
 
+##### Dependencies:
+
+* None
+
 ##### Methods:
 
 * _Launch(Vector2 direction, Sprite \_sprite, int \_damage, float \_falloffTime, int \_maxPenetrations, float \_speed)_ - Initializes projectile with the specified parameters and launches it in the Vector2 direction
