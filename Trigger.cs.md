@@ -1,6 +1,6 @@
 ##### Dependencies:
 
-* Collider2D set as a Trigger
+* None
 
 ##### PublicMethods:
 
