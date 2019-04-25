@@ -4,7 +4,7 @@
 
 ##### Dependencies:
 
-* (Two-way dependency) [ObjectPooler](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/ObjectPooler.cs)
+* [ObjectPooler](https://github.com/ErikOverflow/SimpleIncremental/wiki/ObjectPooler.cs)
 
 ##### PublicMethods:
 
