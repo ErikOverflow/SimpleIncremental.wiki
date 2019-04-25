@@ -6,7 +6,7 @@
 
 * [ObjectPooler](https://github.com/ErikOverflow/SimpleIncremental/wiki/ObjectPooler.cs)
 
-##### PublicMethods:
+##### Configurable Fields:
 
 * None
 
