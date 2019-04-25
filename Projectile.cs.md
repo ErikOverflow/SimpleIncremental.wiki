@@ -1,4 +1,4 @@
-### Script: [Projectile.cs](example.com)
+### Script: [Projectile.cs](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Projectile.cs)
 
 ***
 
