@@ -1,4 +1,8 @@
-##### Dependencies:
+### Script: [Trigger.cs](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Trigger.cs)
+
+***
+
+##### Dependencies (What do I need to include to use this script in another project?):
 
 * None
 
