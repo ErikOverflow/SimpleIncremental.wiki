@@ -10,3 +10,5 @@ UIInventoryPanel.cs can cause a performance bottleneck is too many items are pic
 EnemyAttackMelee.cs had this marked on it: //ToDo - Change tag functionality to selectable option in inspector rather than a hardcoded string. Alternatively, modify phsyics matrix to only allow interaction with player layer.
 
 - ^ Look into this
+
+Refactor SpawnPoint.cs a bit to make field and method names more generic, as well as set some methods to protected instead of public.
