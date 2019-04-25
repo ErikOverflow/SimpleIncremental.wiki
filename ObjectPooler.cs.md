@@ -1,5 +1,5 @@
 ##### Dependencies
-* (Two-way dependency) [PoolableObject](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/PoolableObject.cs)
+* [PoolableObject](https://github.com/ErikOverflow/SimpleIncremental/wiki/PoolableObject.cs)
 
 ##### Public Methods:
 
