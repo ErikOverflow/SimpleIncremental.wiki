@@ -14,7 +14,7 @@
 
 * None
 
-##### Public Fields:
+##### Configurable Fields:
 
 * None
 
