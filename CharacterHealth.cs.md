@@ -1,19 +1,23 @@
-##### Dependencies:
+### Script: [CharacterHealth.cs](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterHealth.cs)
 
-* (Initializer) Either [PlayerStatsSystem](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/PlayerStatsSystem.cs) or [EnemyStatsSystem](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyStatsSystem.cs).
+***
 
-##### Methods:
+##### Dependencies (What do I need to include to use this script in another project?):
 
-* _ResetHealth()_ - Fully heals the character
+* None
+
+##### Public Methods:
+
+* _ResetHealth()_ - Restores the character to maximum health
 * _TakeDamage(int damage)_ - Removes **damage** from **health** (cannot go below 0)
 * _Heal(int healthAmount)_ - Adds **healthAmount** to **health** (cannot go above **maxHealth**)
 
-##### Events:
+##### Public Events:
 
 * _HealthChanged_ - Invoked when damage or healing is done.
 * _OnDeath_ - Invoked when **health** reaches 0.
 
-##### Fields:
+##### Configurable Fields:
 
 * **health**
 * **maxHealth**
