@@ -1,16 +1,20 @@
+### Script: [CharacterHealthUI.cs](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterHealth.cs)
+
+***
+
 ##### Dependencies:
 
-* [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterHealth.cs)
+* [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/wiki/CharacterHealth.cs)
 
-##### Methods:
-
-* None
-
-##### Events:
+##### Public Methods:
 
 * None
 
-##### Fields:
+##### Public Events:
+
+* None
+
+##### Configurable Fields:
 
 * healthBar - **Transform** of the **GameObject** that will be shrunken or increases in size in respect to % health remaining.
 
