@@ -29,4 +29,4 @@
 
 ##### General Overview:
 
-EnemyTargeting's _OnNewTargetAcquired_ triggers "StartFiring". _OnTargetLost_ triggers "StopFiring". While firing, the AttackRanged anim parameter is triggered every **reloadTime** seconds, launching a projectile towards EnemyTargeting's current target.
+EnemyTargeting's _OnNewTargetAcquired_ triggers "StartFiring". _OnTargetLost_ triggers "StopFiring". While firing, ShootProjectile is triggered every **reloadTime** seconds, launching a projectile towards EnemyTargeting's current target.
