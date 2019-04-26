@@ -6,15 +6,15 @@
 
 * (Event-Handler) [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/wiki/CharacterHealth.cs)
 
-##### Methods:
+##### Public Methods:
 
 * None
 
-##### Events:
+##### Public Events:
 
 * None
 
-##### Fields:
+##### Public Fields:
 
 * **coins** - (deprecated) Coins dropped on death
 * **items[]** - Possible character-specific items to be dropped
