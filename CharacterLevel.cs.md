@@ -2,19 +2,19 @@
 
 ***
 
-##### Dependencies:
+##### Public Dependencies:
 
 * None
 
-##### Methods:
+##### Public Methods:
 
 * _LevelUp()_ - Increments **level**
 
-##### Events:
+##### Public Events:
 
 * None
 
-##### Fields:
+##### Configurable Fields:
 
 * **level**
 
