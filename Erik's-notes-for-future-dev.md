@@ -18,3 +18,5 @@ Look into using Mathf.clamp on CharacterHealth to clamp health between 0 and max
 Change CharacterHealthUI to use a slider instead of transform.
 
 Remove LevelUp() method from CharacterLevel. PlayerLevel is now used for the player, so this should be a strict data class. (perhaps eliminate characterLevel altogether)
+
+Modify CharacterLoot to have an item specific droprate, and not a character specific droprate.
