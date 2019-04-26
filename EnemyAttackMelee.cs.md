@@ -6,11 +6,11 @@
 
 * [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/wiki/CharacterHealth.cs)
 
-##### public Methods:
+##### Public Methods:
 
 * None
 
-##### public Events:
+##### Public Events:
 
 * None
 
