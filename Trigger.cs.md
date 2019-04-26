@@ -6,7 +6,7 @@
 
 * None
 
-##### PublicMethods:
+##### Public Methods:
 
 * None
 
@@ -14,7 +14,7 @@
 
 * _OnTriggered(GameObject go)_ - When triggered is tripped, passes the triggering object to subscribers as a parameter.
 
-##### Public Fields:
+##### Configurable Fields:
 
 * None
 
