@@ -12,3 +12,5 @@ EnemyAttackMelee.cs had this marked on it: //ToDo - Change tag functionality to 
 - ^ Look into this
 
 Refactor SpawnPoint.cs a bit to make field and method names more generic, as well as set some methods to protected instead of public.
+
+Look into using Mathf.clamp on CharacterHealth to clamp health between 0 and maxHealth, rather than an if statement.
