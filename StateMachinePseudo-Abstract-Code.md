@@ -1,45 +1,28 @@
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-
-public abstract class StateController<T> : MonoBehaviour where T : StateData
+public abstract class CharStateData : Monobehaviour
 {
-    public T stateData;
-    public State currentState;
-    public State remainState;
-    private bool aiActive;
-
-    void Update()
-    {
-        if (!aiActive)
-            return;
-        currentState.UpdateState (this);
-    }
-
-    public void TransitionToState(State nextState)
-    {
-        if (nextState != remainState) 
-        {
-            currentState = nextState;
-            OnExitState ();
-        }
-    }
-
-    public bool CheckIfCountDownElapsed(float duration)
-    {
-        stateTimeElapsed += Time.deltaTime;
-        return (stateTimeElapsed >= duration);
-    }
-
-    private void OnExitState()
-    {
-        stateTimeElapsed = 0;
-    }
+	//derived classes should cache Monobehaviours and values
 }
 
-public abstract class StateData : Monobehaviour {}
-
-public class EnemyData : StateData
+public abstract class StateController<T> : Monobehaviour where T:CharStateData
 {
-    public EnemyTargetScanner enemyTargetScanner;
+	//public abstract State<T> GetCurrentState();
+	//public abstract State<T> GetRemainState();
+	//public abstract Action<T> GetAction();
+	//public abstract Decision<T> GetDecision();
+	public State<T> currentState;
+	public State<T> remainState;
+	public Action<T>[] actions;
+	public Decision<T>[] decisions;
+	
+	//etc.
+}
+
+public abstract class Action<T> : ScriptableObject where T:CharStateData
+{
+	public abstract void Act(T charStateData);
+}
+
+public abstract class Decision<T> : ScriptableObject where T:CharStateData
+{
+    public abstract bool Decide(T charStateData);
 }
