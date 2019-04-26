@@ -24,3 +24,5 @@ Modify CharacterLoot to have an item specific droprate, and not a character spec
 Add another method to the ObjectPooler that returns a generic component type, rather than just GameObject by default.
 
 Remove CompareTag from the EnemyAttackMelee. Tags are not intuitive. Just get the CharacterHealth component, and handle interactivity between entities using the physics matrix.
+
+Remove EnemyAttackRanged dependency on animator.
