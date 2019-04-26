@@ -1,6 +1,10 @@
+### Script: [CharacterLoot.cs](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterLoot.cs)
+
+***
+
 ##### Dependencies:
 
-* (Event-Handler) [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterHealth.cs)
+* (Event-Handler) [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/wiki/CharacterHealth.cs)
 
 ##### Methods:
 
