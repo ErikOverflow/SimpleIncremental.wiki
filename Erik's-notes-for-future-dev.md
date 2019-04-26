@@ -16,3 +16,5 @@ Refactor SpawnPoint.cs a bit to make field and method names more generic, as wel
 Look into using Mathf.clamp on CharacterHealth to clamp health between 0 and maxHealth, rather than an if statement.
 
 Change CharacterHealthUI to use a slider instead of transform.
+
+Remove LevelUp() method from CharacterLevel. PlayerLevel is now used for the player, so this should be a strict data class. (perhaps eliminate characterLevel altogether)
