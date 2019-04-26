@@ -4,7 +4,7 @@
 
 ##### Dependencies:
 
-* (Event-Handler) [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/wiki/CharacterHealth.cs)
+* [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/wiki/CharacterHealth.cs)
 
 ##### Public Methods:
 
