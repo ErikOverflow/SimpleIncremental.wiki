@@ -26,3 +26,5 @@ Add another method to the ObjectPooler that returns a generic component type, ra
 Remove CompareTag from the EnemyAttackMelee. Tags are not intuitive. Just get the CharacterHealth component, and handle interactivity between entities using the physics matrix.
 
 Remove EnemyAttackRanged dependency on animator.
+
+Revisit EnemyHook's null checks. SpriteRenderer should not be optional. Rendering character visuals will likely be handled by an animator.
