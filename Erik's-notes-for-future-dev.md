@@ -20,3 +20,5 @@ Change CharacterHealthUI to use a slider instead of transform.
 Remove LevelUp() method from CharacterLevel. PlayerLevel is now used for the player, so this should be a strict data class. (perhaps eliminate characterLevel altogether)
 
 Modify CharacterLoot to have an item specific droprate, and not a character specific droprate.
+
+Add another method to the ObjectPooler that returns a generic component type, rather than just GameObject by default.
