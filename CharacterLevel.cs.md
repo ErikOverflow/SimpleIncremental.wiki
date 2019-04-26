@@ -1,7 +1,10 @@
+### Script: [CharacterLevel.cs](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/CharacterLevel.cs)
+
+***
+
 ##### Dependencies:
 
-* (Method-caller) [PlayerProgression](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/PlayerProgression.cs)
-* (Initializer) [DataManager](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/DataManager.cs)
+* None
 
 ##### Methods:
 
@@ -9,7 +12,7 @@
 
 ##### Events:
 
-* _OnLevelUp_ - Invoked during _LevelUp()_
+* None
 
 ##### Fields:
 
@@ -17,4 +20,4 @@
 
 ##### General Overview:
 
-Holds the current level of the character. _LevelUp()_ is called to raise the level of the character by 1.
+Holds the current level of the character.
