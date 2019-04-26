@@ -1,10 +1,12 @@
+### Script: [EnemyAttackRanged.cs](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyAttackRanged.cs)
+
+***
+
 ##### Dependencies:
 
-* (Method-caller) Animator with "AttackRanged" Trigger parameter
-* (Initializer) [EnemyHook](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyHook.cs)
-* (Augment) [EnemyScaleByLevel](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyScaleByLevel.cs)
-* (Targeting) [EnemyTargeting](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/EnemyTargeting.cs)
-* (Object Pool) [ObjectPooler](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/ObjectPooler.cs)
+* EnemyTargeting
+* [ObjectPooler](https://github.com/ErikOverflow/SimpleIncremental/wiki/ObjectPooler.cs)
+* [Projectile](https://github.com/ErikOverflow/SimpleIncremental/wiki/Projectile.cs)
 
 ##### Methods:
 
@@ -26,7 +28,5 @@
 * **layer** - Layer that the projectile will be launched from (because the Enemy Projectile layer doesn't interact with the Enemy layer, etc.)
 
 ##### General Overview:
-
-EnemyHook initializes all fields except **projectilePrefab** and **layer** (these fields are configured via inspector). Then EnemyScaleByLevel augments the damage.
 
 EnemyTargeting's _OnNewTargetAcquired_ triggers "StartFiring". _OnTargetLost_ triggers "StopFiring". While firing, the AttackRanged anim parameter is triggered every **reloadTime** seconds, launching a projectile towards EnemyTargeting's current target.
