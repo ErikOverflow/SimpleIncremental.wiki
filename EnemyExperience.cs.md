@@ -21,4 +21,4 @@
 
 ##### General Overview:
 
-**Experience** is initialized by EnemyHook, then it is augmented by EnemyScaleByLevel. The CharacterHealth's OnDeath event triggers delivery of the experience through the singleton PlayerProgression instance's _GainExperience(**experience**)_.
+The CharacterHealth's OnDeath event triggers delivery of the experience through the singleton PlayerLevel instance's _GainExperience(**experience**)_.
