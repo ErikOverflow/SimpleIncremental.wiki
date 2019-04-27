@@ -12,4 +12,3 @@
 * Player Weapon Ranged Controller
 * Player Weapon Melee Controller
 * Player Movement Controller
-* Player Death Handler
