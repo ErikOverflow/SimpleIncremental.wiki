@@ -9,7 +9,7 @@ Prior to diving in, consider checking out one of [Unity's tutorials](https://uni
 
 ### [Enemy Hook and Stats System](https://github.com/ErikOverflow/SimpleIncremental/wiki/Enemy-Hook-and-Enemy-Stats-System)
 
-Script Documentation
+### Script Documentation
 
 <details><summary>General Scripts</summary>
 
