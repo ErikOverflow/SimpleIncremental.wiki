@@ -6,7 +6,7 @@ Each state contains:
 * **Actions**
     * Unique logic performed while in the state.
 * **Transitions**
-    * How does the system move between states
+    * How this state _transitions_ to other states
 
 Every cycle (in this example, the Update() cycle) the state machine performs all actions and transitions for the current state. If a transition decides to change states, then the current state migrates to the new state immediately.
 
