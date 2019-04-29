@@ -1,6 +1,6 @@
 There are a few modifications I have made to the scripts provided by Unity, such as enabling the GameEventListeners to listen to multiple different events. For direct reference here are the 2 customized GameEvent scripts: [Game Event Listener Script](https://github.com/ErikOverflow/SimpleIncremental/blob/5e655ce091b7e5ca5bc8b19629a42eafc6f04097/Simple%20Incremental/Assets/Scripts/GameEventListener.cs), [Game Event Script](https://github.com/ErikOverflow/SimpleIncremental/blob/5e655ce091b7e5ca5bc8b19629a42eafc6f04097/Simple%20Incremental/Assets/Scripts/GameEvent.cs)
 
-I have since removed these modifications from the master branch, since they soon became a replacement for standard subscribable events.
+I have since removed these modifications from the master branch, since they soon became a replacement for standard subscribable events and removed reflection/good code maintenance practices from many of the use cases.
 
 # Why use an event system?
 
