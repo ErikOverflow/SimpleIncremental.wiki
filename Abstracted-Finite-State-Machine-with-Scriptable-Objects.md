@@ -10,4 +10,4 @@ Each state contains:
 
 # Why use an a Finite State Machine?
 
-A state machine is an organizational tool. However, it 
+A state machine acts as a manager of your more granular components and can be a very useful tool in organizing/maintaining them. However, improper usage of a Finite State Machine can directly contradict singular responsibility and slog future development.
