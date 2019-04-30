@@ -192,6 +192,6 @@ Transitions: Scan for Target? True = Remain State, False = Idle State
 ##### Future customization
 With our current example game being so simple, there aren't many more decisions that an enemy can make. Perhaps adding a "Dead" decision could be made rather than utilizing events, but this is a design decision that needs to be weighed carefully. A state machine can be useful in decoupling logic between two scripts, but the less coupling you have results in more configuration for the designer. I generally consider one-way coupling acceptable and sometimes best practice from an organizational perspective. 
 
-Please evaluate your use-cases for a state machine before implementing. Many games don't have a need for a custom state machine. This simple incremental game would actually be simpler without one, but there have been a few developers who felt it was necessary to keep the project organized. I'll likely remove the state machine functionality in the near future, but will leave this article up for learning. 
+Please evaluate your use-cases for a state machine before implementing. Many games don't have a need for a custom state machine. This simple incremental game would actually be simpler without one. I'll likely remove the state machine functionality in the near future, but will leave this article up for learning. 
 
 I'm guilty of wielding new development techniques like Maslow's hammer. "When you have a hammer, every problem looks like a nail".
