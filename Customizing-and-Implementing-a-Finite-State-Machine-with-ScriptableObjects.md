@@ -1,1 +1,1 @@
-### Implementation of an [Abstract Finite State Machine with ScriptableObjects](https://github.com/ErikOverflow/AbstractFSM/blob/master/README.md)
+### Implementation of an [Abstract Finite State Machine with ScriptableObjects](https://github.com/ErikOverflow/AbstractFSM)
