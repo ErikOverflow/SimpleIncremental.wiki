@@ -1,15 +1,15 @@
 # Implementation of an [Abstract Finite State Machine with ScriptableObjects](https://github.com/ErikOverflow/AbstractFSM)
 
-The full implementation for an enemy state machine of the above code can be found in the [Enemy State Controller](https://github.com/ErikOverflow/SimpleIncremental/tree/master/Simple%20Incremental/Assets/Scripts/Enemy%20State%20Controller) folder of this project.
+The full implementation for an enemy state machine of the above code can be found in the [Enemy State Controller](https://github.com/ErikOverflow/SimpleIncremental/blob/bb86111acd3460ab6c61278c0434222a502a8995/Simple%20Incremental/Assets/Scripts/Enemy%20State%20Controller) folder of this project.
 
 ## Identify Critical Monobehaviours
 
-First, the critical monobehaviours that the state controller will control are discovered and an [implementation of CharStateData](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Enemy%20State%20Controller/Implementation/EnemyStateData.cs)is created:
+First, the critical monobehaviours that the state controller will control are discovered and an [implementation of CharStateData](https://github.com/ErikOverflow/SimpleIncremental/blob/bb86111acd3460ab6c61278c0434222a502a8995/Simple%20Incremental/Assets/Scripts/Enemy%20State%20Controller/Implementation/EnemyStateData.cs)is created:
 
 ```
 public class EnemyStateData : CharStateData
 {
-    [System.NonSerialized] public [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Generic%20Character%20Scripts/CharacterHealth.cs) characterHealth;
+    [System.NonSerialized] public CharacterHealth characterHealth;
     [System.NonSerialized] public Transform currentTarget = null;
 ...
 
@@ -19,7 +19,7 @@ public class EnemyStateData : CharStateData
 ...
 ```
 
-The enemy's health is definitely going to be a driving factor in its decision-making, so we can add it to the EnemyStateData class out of the gate. We will create an "Attacking" state for our first example. In this example, enemies will need to scan for players and begin chasing them if they're "spotted". From this knowledge, we can assume that the EnemyStateData will need to keep track of a **currentTarget** transform to chase after, so I add that in here at the start. We will add additional needed Monobehaviours as implementation continues.
+The enemy's [CharacterHealth](https://github.com/ErikOverflow/SimpleIncremental/blob/bb86111acd3460ab6c61278c0434222a502a8995/Simple%20Incremental/Assets/Scripts/Monobehaviours/Generic%20Character%20Scripts/CharacterHealth.cs) component is definitely going to be a driving factor in its decision-making in the future, so we can add it to the EnemyStateData class out of the gate. We will create an "Attacking" state for our first example. In this example, enemies will need to scan for players and begin chasing them if they're "spotted". From this knowledge, we can assume that the EnemyStateData will need to keep track of a **currentTarget** transform to chase after, so I add that in here at the start. We will add additional needed Monobehaviours as implementation continues.
 
 Since the EnemyStateData is a monobehaviour and will be attached to the enemy character it is controlling and CharacterHealth should be attach to the character as well, we can leverage the _Awake()_ method to initialize. In order to avoid confusion for our designer, we also set those fields as NonSerialized to protect it from inspector changes (HideInInspector works similarly, but if the field was previously exposed to the inspector it doesn't "reset" this value and can cause even more confusion).
 
@@ -149,7 +149,7 @@ Now, whenever this decision is checked it will check for any overlapping collide
 
 ### EnemyChase Action
 Now that have decision that can lead us to chasing an enemy, we can implement the action. For the action, we will need the following added to the EnemyStateData:
-* [EnemyMovementController](https://github.com/ErikOverflow/SimpleIncremental/blob/master/Simple%20Incremental/Assets/Scripts/Monobehaviours/Enemy%20Scripts/EnemyMovementController.cs) enemyMovementController
+* [EnemyMovementController](https://github.com/ErikOverflow/SimpleIncremental/blob/bb86111acd3460ab6c61278c0434222a502a8995/Simple%20Incremental/Assets/Scripts/Monobehaviours/Enemy%20Scripts/EnemyMovementController.cs) enemyMovementController
 
 The EnemyMovementController already has a "ChaseTarget" method, so implementation should be simple:
 
@@ -188,3 +188,10 @@ Transitions: Scan For Target? True = Attacking State, False = Remain State
 My Attacking State should have:
 Actions: Enemy Chase
 Transitions: Scan for Target? True = Remain State, False = Idle State
+
+##### Future customization
+With our current example game being so simple, there aren't many more decisions that an enemy can make. Perhaps adding a "Dead" decision could be made rather than utilizing events, but this is a design decision that needs to be weighed carefully. A state machine can be useful in decoupling logic between two scripts, but the less coupling you have results in more configuration for the designer. I generally consider one-way coupling acceptable and sometimes best practice from an organizational perspective. 
+
+Please evaluate your use-cases for a state machine before implementing. Many games don't have a need for a custom state machine. This simple incremental game would actually be simpler without one, but there have been a few developers who felt it was necessary to keep the project organized. I'll likely remove the state machine functionality in the near future, but will leave this article up for learning. 
+
+I'm guilty of wielding new development techniques like Maslow's hammer. "When you have a hammer, every problem looks like a nail".
