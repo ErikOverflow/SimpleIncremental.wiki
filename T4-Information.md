@@ -1,6 +1,6 @@
 http://www.gamasutra.com/blogs/ByronMayne/20160121/258356/Code_Generation_in_Unity.php
 
-TestingTemplate.tt:
+TestingTemplate.tt (Don't use this. Just generate a preprocessed template):
 ```
 <#@ template debug="false" hostspecific="false" language="C#" #>
 <#@ output extension=".cs" #>
