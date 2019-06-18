@@ -11,4 +11,8 @@ Sound good?
 -Enterpreneur
 ```
 
-There's nothing natively wrong with this request, but this pitch isn't going to get any skilled developers on board. Very few ideas are novel/valuable, and these valuable ideas are painstakingly difficult to execute.
+There's nothing natively wrong with this request, but this pitch isn't going to get any skilled developers on board. Very few ideas are novel/valuable, and ideas that are valuable are painstakingly difficult to execute and cannot be achieved without an organized team.
+
+## How to properly pitch an idea
+
+Provide some damn value. Provide funding for assets. Provide marketing or UI/UX expertise. Provide your own programming knowledge. Art skills. Architectural layouts. Industry specific knowledge.
